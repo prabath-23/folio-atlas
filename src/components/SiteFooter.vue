@@ -1,35 +1,31 @@
 <script setup lang="ts">
-import BrandMark from './BrandMark.vue'
-import { navigation, site } from '@/content'
+import { categories, navigation, site } from '@/content'
 const year = new Date().getFullYear()
 </script>
 
 <template>
-  <footer class="mt-32 border-t border-line pt-16 pb-10 lg:mt-48">
-    <div class="container-editorial">
-      <div class="grid gap-12 md:grid-cols-12">
-        <div class="md:col-span-5">
-          <BrandMark />
-          <p class="mt-6 max-w-sm text-sm text-mute">{{ site.footer.statement }}</p>
-          <a :href="`mailto:${site.contact.email}`" class="link-underline mt-6 inline-block text-sm text-paper">{{ site.contact.email }}</a>
-        </div>
-        <nav aria-label="Footer" class="md:col-span-3 md:col-start-7">
-          <h2 class="eyebrow mb-5 !font-sans">Navigate</h2>
-          <ul class="space-y-3 text-sm">
-            <li v-for="item in navigation.primary" :key="item.to"><RouterLink :to="item.to" class="link-underline text-paper/85 hover:text-paper">{{ item.label }}</RouterLink></li>
-          </ul>
-        </nav>
-        <nav aria-label="Legal" class="md:col-span-3">
-          <h2 class="eyebrow mb-5 !font-sans">Policies</h2>
-          <ul class="space-y-3 text-sm">
-            <li v-for="item in navigation.legal" :key="item.to"><RouterLink :to="item.to" class="link-underline text-paper/85 hover:text-paper">{{ item.label }}</RouterLink></li>
-          </ul>
-        </nav>
+  <footer class="bg-night text-gray-300">
+    <div class="container-site grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <p class="text-lg font-extrabold text-white">{{ site.brand.name }}</p>
+        <p class="mt-3 max-w-sm text-sm leading-6">{{ site.footer.statement }}</p>
+        <a :href="`mailto:${site.contact.email}`" class="mt-4 inline-block text-sm font-semibold text-accent hover:underline">{{ site.contact.email }}</a>
       </div>
-      <div class="mt-20 flex flex-col gap-3 border-t border-line pt-6 text-xs text-mute sm:flex-row sm:justify-between">
-        <p>© {{ year }} {{ site.footer.copyright }}</p>
-        <p>{{ site.brand.location }}</p>
-      </div>
+      <nav aria-labelledby="f-nav" class="lg:col-span-2 lg:col-start-6">
+        <h2 id="f-nav" class="text-sm font-semibold !text-white">Directory</h2>
+        <ul class="mt-4 space-y-2.5 text-sm"><li v-for="i in navigation.primary" :key="i.to"><RouterLink :to="i.to" class="hover:text-white">{{ i.label }}</RouterLink></li></ul>
+      </nav>
+      <nav aria-labelledby="f-cat" class="lg:col-span-3">
+        <h2 id="f-cat" class="text-sm font-semibold !text-white">Categories</h2>
+        <ul class="mt-4 space-y-2.5 text-sm"><li v-for="c in categories" :key="c.slug"><RouterLink :to="`/categories/${c.slug}`" class="hover:text-white">{{ c.name }}</RouterLink></li></ul>
+      </nav>
+      <nav aria-labelledby="f-legal" class="lg:col-span-2">
+        <h2 id="f-legal" class="text-sm font-semibold !text-white">Policies</h2>
+        <ul class="mt-4 space-y-2.5 text-sm"><li v-for="i in navigation.legal" :key="i.to"><RouterLink :to="i.to" class="hover:text-white">{{ i.label }}</RouterLink></li></ul>
+      </nav>
+    </div>
+    <div class="border-t border-white/10">
+      <p class="container-site py-5 text-xs text-gray-400">© {{ year }} {{ site.footer.copyright }}</p>
     </div>
   </footer>
 </template>

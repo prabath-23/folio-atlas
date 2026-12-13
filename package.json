@@ -1,5 +1,5 @@
 {
-  "name": "maison-talent",
+  "name": "folio-directory",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -9,10 +9,10 @@
     "typecheck": "vue-tsc -b",
     "preview": "vite preview",
     "images": "node scripts/generate-placeholders.mjs",
-    "postbuild": "node -e \"require('fs').copyFileSync('dist/index.html','dist/404.html')\""
+    "postbuild": "node -e \"require('fs').copyFileSync('dist/index.html','dist/404.html')\"",
+    "screenshots": "node scripts/screenshots.mjs"
   },
   "dependencies": {
-    "@fontsource/cormorant-garamond": "^5.3.1",
     "@fontsource/inter": "^5.3.2",
     "lucide-vue-next": "^1.0.0",
     "vue": "^3.5.47",
@@ -23,6 +23,7 @@
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
+    "playwright": "^1.66.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "vite": "^8.4.2",

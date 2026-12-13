@@ -1,43 +1,68 @@
 <script setup lang="ts">
-import { ArrowRight } from 'lucide-vue-next'
 import HeroSection from '@/components/HeroSection.vue'
-import SectionHeading from '@/components/SectionHeading.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
+import CategoryCard from '@/components/CategoryCard.vue'
 import ProfileGrid from '@/components/ProfileGrid.vue'
-import AboutSection from '@/components/AboutSection.vue'
-import MasonryGallery from '@/components/MasonryGallery.vue'
+import InfoBlocks from '@/components/InfoBlocks.vue'
+import ImageTextSection from '@/components/ImageTextSection.vue'
+import ImageGallery from '@/components/ImageGallery.vue'
 import FaqAccordion from '@/components/FaqAccordion.vue'
-import { faq, profiles, site } from '@/content'
+import { categories, faq, profiles, site } from '@/content'
 import { useMeta } from '@/composables/useMeta'
 
 useMeta({ path: '/' })
-const featured = profiles.filter((p) => p.featured).slice(0, 6)
+const featured = profiles.filter((p) => p.featured).slice(0, 8)
 </script>
 
 <template>
   <HeroSection />
 
-  <section class="container-editorial mt-32 lg:mt-48" aria-label="Featured portfolios">
-    <SectionHeading :eyebrow="site.featured.eyebrow" :title="site.featured.title" :intro="site.featured.intro" />
-    <div class="mt-16 lg:mt-20"><ProfileGrid :profiles="featured" /></div>
-    <div class="mt-16 flex justify-center lg:mt-12">
-      <RouterLink to="/portfolio" class="btn-line group">View the full roster <ArrowRight :size="16" :stroke-width="1.25" aria-hidden="true" class="transition-transform duration-500 group-hover:translate-x-1" /></RouterLink>
+  <section class="section" aria-labelledby="cat-title">
+    <div class="container-site">
+      <SectionHeader id="cat-title" :title="site.categoriesSection.title" :intro="site.categoriesSection.intro" :action="{ label: 'All categories', to: '/categories' }" />
+      <ul class="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3 lg:gap-6">
+        <li v-for="c in categories" :key="c.slug"><CategoryCard :category="c" /></li>
+      </ul>
     </div>
   </section>
 
-  <div class="mt-32 lg:mt-48"><AboutSection /></div>
-
-  <section class="container-editorial mt-32 lg:mt-48" aria-label="Photography gallery">
-    <SectionHeading :eyebrow="site.gallery.eyebrow" :title="site.gallery.title" :intro="site.gallery.intro" />
-    <div class="mt-16"><MasonryGallery :images="site.gallery.images" label="Photography gallery viewer" /></div>
+  <section class="section bg-surface" aria-labelledby="feat-title">
+    <div class="container-site">
+      <SectionHeader id="feat-title" :title="site.featuredSection.title" :intro="site.featuredSection.intro" :action="{ label: 'View all profiles', to: '/profiles' }" />
+      <ProfileGrid :profiles="featured" />
+    </div>
   </section>
 
-  <section class="container-editorial mt-32 lg:mt-48" aria-labelledby="faq-title">
-    <div class="grid gap-10 md:grid-cols-12">
-      <div class="md:col-span-4">
-        <p class="eyebrow" v-reveal>{{ site.faqSection.eyebrow }}</p>
-        <h2 id="faq-title" class="display-lg mt-6" v-reveal="80">{{ site.faqSection.title }}</h2>
+  <section class="section" aria-label="About the directory">
+    <div class="container-site"><ImageTextSection :content="site.aboutSplit" /></div>
+  </section>
+
+  <section class="section bg-night" aria-labelledby="how-title">
+    <div class="container-site">
+      <SectionHeader id="how-title" light :title="site.infoBlocks.title" :intro="site.infoBlocks.intro" />
+      <InfoBlocks :items="site.infoBlocks.items" />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="gal-title">
+    <div class="container-site">
+      <SectionHeader id="gal-title" :title="site.gallery.title" :intro="site.gallery.intro" />
+      <ImageGallery :images="site.gallery.images" label="Gallery viewer" />
+    </div>
+  </section>
+
+  <section class="section bg-surface" aria-label="Privacy and consent">
+    <div class="container-site"><ImageTextSection :content="site.standardsSplit" reverse /></div>
+  </section>
+
+  <section class="section" aria-labelledby="faq-title">
+    <div class="container-site grid gap-8 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <h2 id="faq-title" class="h2">{{ site.faqSection.title }}</h2>
+        <p class="mt-2 text-muted">{{ site.faqSection.intro }}</p>
+        <a :href="`mailto:${site.contact.email}`" class="btn-outline mt-6">Contact the directory team</a>
       </div>
-      <div class="md:col-span-8" v-reveal="120"><FaqAccordion :items="faq" /></div>
+      <div class="lg:col-span-8"><FaqAccordion :items="faq" /></div>
     </div>
   </section>
 </template>

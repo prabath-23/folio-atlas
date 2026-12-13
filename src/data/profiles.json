@@ -1,390 +1,808 @@
 [
   {
-    "slug": "elena-varga",
-    "displayName": "Elena Varga",
-    "discipline": "Editorial & Beauty",
-    "summary": "A Budapest-trained dancer turned editorial model, Elena is known for stillness and precise, architectural posing.",
+    "slug": "maya-chen",
+    "displayName": "Maya Chen",
+    "category": "fashion-models",
+    "location": "Singapore",
+    "summary": "Runway and editorial model with a background in contemporary dance.",
     "biography": [
-      "Elena began modelling after a decade of contemporary dance training. Her work favours restraint: long holds, minimal movement and a strong sense of line. She works mainly in studio editorial and beauty, and collaborates often with photographers working in natural light."
+      "Maya has worked professionally for 7 years. Runway and editorial model with a background in contemporary dance. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 7,
+    "skills": [
+      "Runway",
+      "Editorial",
+      "Lookbook"
+    ],
+    "languages": [
+      "English",
+      "Mandarin"
     ],
     "cover": {
-      "src": "/images/profiles/elena-varga/cover.svg",
-      "alt": "Elena Varga, portfolio cover portrait in soft studio light"
+      "src": "/images/profiles/maya-chen/cover.svg",
+      "alt": "Maya Chen, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
     },
     "gallery": [
       {
-        "src": "/images/profiles/elena-varga/1.svg",
-        "alt": "Elena Varga: studio portrait in directional light",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/maya-chen/1.svg",
+        "alt": "Maya Chen, portfolio image 1",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/elena-varga/2.svg",
-        "alt": "Elena Varga: three-quarter portrait against a dark backdrop",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/maya-chen/2.svg",
+        "alt": "Maya Chen, portfolio image 2",
+        "width": 800,
+        "height": 800
       },
       {
-        "src": "/images/profiles/elena-varga/3.svg",
-        "alt": "Elena Varga: square-format close portrait",
-        "width": 900,
-        "height": 900
+        "src": "/images/profiles/maya-chen/3.svg",
+        "alt": "Maya Chen, portfolio image 3",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/elena-varga/4.svg",
-        "alt": "Elena Varga: editorial portrait with soft shadow",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/elena-varga/5.svg",
-        "alt": "Elena Varga: portrait study in warm tones",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/maya-chen/4.svg",
+        "alt": "Maya Chen, portfolio image 4",
+        "width": 800,
+        "height": 800
       }
     ],
     "experience": [
       {
-        "title": "Editorial campaign for an independent fashion quarterly",
+        "title": "Runway, seasonal ready-to-wear presentation",
+        "year": "2025"
+      },
+      {
+        "title": "Editorial story for an independent fashion magazine",
         "year": "2024"
       },
       {
-        "title": "Beauty lookbook for a skincare atelier",
+        "title": "Lookbook for a contemporary label",
         "year": "2023"
-      },
-      {
-        "title": "Runway, emerging designers showcase",
-        "year": "2022"
       }
-    ],
-    "languages": [
-      "Hungarian",
-      "English",
-      "French"
     ],
     "featured": true
   },
   {
-    "slug": "amara-okafor",
-    "displayName": "Amara Okafor",
-    "discipline": "Fashion & Runway",
-    "summary": "A Lagos-born runway model whose work spans couture presentations and long-form editorial stories.",
+    "slug": "daniel-osei",
+    "displayName": "Daniel Osei",
+    "category": "commercial-models",
+    "location": "London",
+    "summary": "Commercial and lifestyle model for retail, sportswear and print campaigns.",
     "biography": [
-      "Amara studied architecture before signing her first runway contract. She brings an eye for structure to every set, and is sought after for movement-led editorial work and live presentations."
+      "Daniel has worked professionally for 5 years. Commercial and lifestyle model for retail, sportswear and print campaigns. This is a fictional sample profile used to demonstrate the directory layout."
     ],
-    "cover": {
-      "src": "/images/profiles/amara-okafor/cover.svg",
-      "alt": "Amara Okafor, portfolio cover portrait in soft studio light"
-    },
-    "gallery": [
-      {
-        "src": "/images/profiles/amara-okafor/1.svg",
-        "alt": "Amara Okafor: studio portrait in directional light",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/amara-okafor/2.svg",
-        "alt": "Amara Okafor: three-quarter portrait against a dark backdrop",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/amara-okafor/3.svg",
-        "alt": "Amara Okafor: square-format close portrait",
-        "width": 900,
-        "height": 900
-      },
-      {
-        "src": "/images/profiles/amara-okafor/4.svg",
-        "alt": "Amara Okafor: editorial portrait with soft shadow",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/amara-okafor/5.svg",
-        "alt": "Amara Okafor: portrait study in warm tones",
-        "width": 900,
-        "height": 1125
-      }
-    ],
-    "experience": [
-      {
-        "title": "Couture presentation, independent maison",
-        "year": "2024"
-      },
-      {
-        "title": "Twelve-page editorial story, art & fashion annual",
-        "year": "2023"
-      },
-      {
-        "title": "Seasonal lookbook for a knitwear label",
-        "year": "2022"
-      }
+    "yearsExperience": 5,
+    "skills": [
+      "Lifestyle",
+      "Print",
+      "Catalogue"
     ],
     "languages": [
       "English",
-      "Yoruba",
-      "Italian"
-    ],
-    "featured": true
-  },
-  {
-    "slug": "lucien-moreau",
-    "displayName": "Lucien Moreau",
-    "discipline": "Menswear & Commercial",
-    "summary": "A former sculptor whose quiet, tactile presence suits tailoring, menswear and fragrance campaigns.",
-    "biography": [
-      "Lucien spent his twenties in a sculpture studio in Lyon. His modelling work leans toward tailoring and slow, considered portraiture, and he is comfortable on location in all weather."
+      "Twi"
     ],
     "cover": {
-      "src": "/images/profiles/lucien-moreau/cover.svg",
-      "alt": "Lucien Moreau, portfolio cover portrait in soft studio light"
+      "src": "/images/profiles/daniel-osei/cover.svg",
+      "alt": "Daniel Osei, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
     },
     "gallery": [
       {
-        "src": "/images/profiles/lucien-moreau/1.svg",
-        "alt": "Lucien Moreau: studio portrait in directional light",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/daniel-osei/1.svg",
+        "alt": "Daniel Osei, portfolio image 1",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/lucien-moreau/2.svg",
-        "alt": "Lucien Moreau: three-quarter portrait against a dark backdrop",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/daniel-osei/2.svg",
+        "alt": "Daniel Osei, portfolio image 2",
+        "width": 800,
+        "height": 800
       },
       {
-        "src": "/images/profiles/lucien-moreau/3.svg",
-        "alt": "Lucien Moreau: square-format close portrait",
-        "width": 900,
-        "height": 900
+        "src": "/images/profiles/daniel-osei/3.svg",
+        "alt": "Daniel Osei, portfolio image 3",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/lucien-moreau/4.svg",
-        "alt": "Lucien Moreau: editorial portrait with soft shadow",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/lucien-moreau/5.svg",
-        "alt": "Lucien Moreau: portrait study in warm tones",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/daniel-osei/4.svg",
+        "alt": "Daniel Osei, portfolio image 4",
+        "width": 800,
+        "height": 800
       }
     ],
     "experience": [
       {
-        "title": "Tailoring campaign for a heritage menswear house",
-        "year": "2024"
+        "title": "Print campaign for a national retailer",
+        "year": "2025"
       },
       {
-        "title": "Fragrance still-life and portrait series",
+        "title": "Lifestyle shoot for a travel brand",
         "year": "2023"
       },
       {
-        "title": "Catalogue work for a contemporary outerwear brand",
+        "title": "Catalogue for an outdoor clothing company",
         "year": "2021"
       }
     ],
+    "featured": true
+  },
+  {
+    "slug": "lucia-ferreira",
+    "displayName": "Lucía Ferreira",
+    "category": "actors",
+    "location": "Lisbon",
+    "summary": "Screen and stage actor working in Portuguese, Spanish and English productions.",
+    "biography": [
+      "Lucía has worked professionally for 9 years. Screen and stage actor working in Portuguese, Spanish and English productions. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 9,
+    "skills": [
+      "Screen",
+      "Stage",
+      "Voice-over"
+    ],
     "languages": [
-      "French",
+      "Portuguese",
+      "Spanish",
       "English"
     ],
-    "featured": true
-  },
-  {
-    "slug": "sofia-lindqvist",
-    "displayName": "Sofia Lindqvist",
-    "discipline": "Beauty & Lifestyle",
-    "summary": "Stockholm-based and known for natural, unretouched beauty work with a strong documentary sensibility.",
-    "biography": [
-      "Sofia’s work is defined by honesty: minimal retouching, natural light and real texture. She is a frequent collaborator on beauty and lifestyle projects that value authenticity over polish."
-    ],
     "cover": {
-      "src": "/images/profiles/sofia-lindqvist/cover.svg",
-      "alt": "Sofia Lindqvist, portfolio cover portrait in soft studio light"
+      "src": "/images/profiles/lucia-ferreira/cover.svg",
+      "alt": "Lucía Ferreira, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
     },
     "gallery": [
       {
-        "src": "/images/profiles/sofia-lindqvist/1.svg",
-        "alt": "Sofia Lindqvist: studio portrait in directional light",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/lucia-ferreira/1.svg",
+        "alt": "Lucía Ferreira, portfolio image 1",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/sofia-lindqvist/2.svg",
-        "alt": "Sofia Lindqvist: three-quarter portrait against a dark backdrop",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/lucia-ferreira/2.svg",
+        "alt": "Lucía Ferreira, portfolio image 2",
+        "width": 800,
+        "height": 800
       },
       {
-        "src": "/images/profiles/sofia-lindqvist/3.svg",
-        "alt": "Sofia Lindqvist: square-format close portrait",
-        "width": 900,
-        "height": 900
+        "src": "/images/profiles/lucia-ferreira/3.svg",
+        "alt": "Lucía Ferreira, portfolio image 3",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/sofia-lindqvist/4.svg",
-        "alt": "Sofia Lindqvist: editorial portrait with soft shadow",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/sofia-lindqvist/5.svg",
-        "alt": "Sofia Lindqvist: portrait study in warm tones",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/lucia-ferreira/4.svg",
+        "alt": "Lucía Ferreira, portfolio image 4",
+        "width": 800,
+        "height": 800
       }
     ],
     "experience": [
       {
-        "title": "Clean-beauty campaign, Scandinavian skincare brand",
+        "title": "Supporting role, regional theatre production",
+        "year": "2025"
+      },
+      {
+        "title": "Featured role in a short film",
         "year": "2024"
       },
       {
-        "title": "Lifestyle editorial, design & interiors journal",
+        "title": "Voice-over for an educational series",
         "year": "2023"
-      },
-      {
-        "title": "Hair campaign, independent salon group",
-        "year": "2022"
       }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "arjun-mehta",
+    "displayName": "Arjun Mehta",
+    "category": "presenters",
+    "location": "Mumbai",
+    "summary": "Bilingual event host and presenter for conferences and broadcast segments.",
+    "biography": [
+      "Arjun has worked professionally for 8 years. Bilingual event host and presenter for conferences and broadcast segments. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 8,
+    "skills": [
+      "Live events",
+      "Panels",
+      "Broadcast"
     ],
     "languages": [
-      "Swedish",
       "English",
-      "German"
-    ],
-    "featured": true
-  },
-  {
-    "slug": "kenji-arata",
-    "displayName": "Kenji Arata",
-    "discipline": "Editorial & Runway",
-    "summary": "A Tokyo-born model working between runway and conceptual editorial with a graphic, modern silhouette.",
-    "biography": [
-      "Kenji moves easily between the precision of runway and the experimentation of conceptual editorial. He has a background in graphic design and often contributes ideas to the visual direction of a shoot."
+      "Hindi",
+      "Marathi"
     ],
     "cover": {
-      "src": "/images/profiles/kenji-arata/cover.svg",
-      "alt": "Kenji Arata, portfolio cover portrait in soft studio light"
+      "src": "/images/profiles/arjun-mehta/cover.svg",
+      "alt": "Arjun Mehta, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
     },
     "gallery": [
       {
-        "src": "/images/profiles/kenji-arata/1.svg",
-        "alt": "Kenji Arata: studio portrait in directional light",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/arjun-mehta/1.svg",
+        "alt": "Arjun Mehta, portfolio image 1",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/kenji-arata/2.svg",
-        "alt": "Kenji Arata: three-quarter portrait against a dark backdrop",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/arjun-mehta/2.svg",
+        "alt": "Arjun Mehta, portfolio image 2",
+        "width": 800,
+        "height": 800
       },
       {
-        "src": "/images/profiles/kenji-arata/3.svg",
-        "alt": "Kenji Arata: square-format close portrait",
-        "width": 900,
-        "height": 900
+        "src": "/images/profiles/arjun-mehta/3.svg",
+        "alt": "Arjun Mehta, portfolio image 3",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/kenji-arata/4.svg",
-        "alt": "Kenji Arata: editorial portrait with soft shadow",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/kenji-arata/5.svg",
-        "alt": "Kenji Arata: portrait study in warm tones",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/arjun-mehta/4.svg",
+        "alt": "Arjun Mehta, portfolio image 4",
+        "width": 800,
+        "height": 800
       }
     ],
     "experience": [
       {
-        "title": "Runway, avant-garde menswear presentation",
-        "year": "2024"
+        "title": "Host, annual industry conference",
+        "year": "2025"
       },
       {
-        "title": "Conceptual editorial, contemporary art magazine",
+        "title": "Moderator, live-streamed panel series",
         "year": "2023"
       },
       {
-        "title": "Eyewear campaign for an independent optician",
-        "year": "2022"
+        "title": "Presenter, community radio segment",
+        "year": "2021"
       }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "hannah-berg",
+    "displayName": "Hannah Berg",
+    "category": "photographers",
+    "location": "Berlin",
+    "summary": "Portrait and fashion photographer known for natural-light studio work.",
+    "biography": [
+      "Hannah has worked professionally for 11 years. Portrait and fashion photographer known for natural-light studio work. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 11,
+    "skills": [
+      "Portrait",
+      "Fashion",
+      "Product"
+    ],
+    "languages": [
+      "German",
+      "English"
+    ],
+    "cover": {
+      "src": "/images/profiles/hannah-berg/cover.svg",
+      "alt": "Hannah Berg, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/hannah-berg/1.svg",
+        "alt": "Hannah Berg, portfolio image 1",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/hannah-berg/2.svg",
+        "alt": "Hannah Berg, portfolio image 2",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "src": "/images/profiles/hannah-berg/3.svg",
+        "alt": "Hannah Berg, portfolio image 3",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/hannah-berg/4.svg",
+        "alt": "Hannah Berg, portfolio image 4",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "experience": [
+      {
+        "title": "Portrait series for a cultural publication",
+        "year": "2025"
+      },
+      {
+        "title": "Campaign imagery for a footwear label",
+        "year": "2024"
+      },
+      {
+        "title": "Group exhibition of studio portraits",
+        "year": "2023"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "sofia-alvarez",
+    "displayName": "Sofia Álvarez",
+    "category": "stylists",
+    "location": "Madrid",
+    "summary": "Wardrobe stylist for editorial shoots, campaigns and short films.",
+    "biography": [
+      "Sofia has worked professionally for 6 years. Wardrobe stylist for editorial shoots, campaigns and short films. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 6,
+    "skills": [
+      "Wardrobe",
+      "Make-up",
+      "On-set"
+    ],
+    "languages": [
+      "Spanish",
+      "English",
+      "French"
+    ],
+    "cover": {
+      "src": "/images/profiles/sofia-alvarez/cover.svg",
+      "alt": "Sofia Álvarez, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/sofia-alvarez/1.svg",
+        "alt": "Sofia Álvarez, portfolio image 1",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/sofia-alvarez/2.svg",
+        "alt": "Sofia Álvarez, portfolio image 2",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "src": "/images/profiles/sofia-alvarez/3.svg",
+        "alt": "Sofia Álvarez, portfolio image 3",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/sofia-alvarez/4.svg",
+        "alt": "Sofia Álvarez, portfolio image 4",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "experience": [
+      {
+        "title": "Wardrobe styling for a short film",
+        "year": "2025"
+      },
+      {
+        "title": "Editorial styling, quarterly magazine",
+        "year": "2023"
+      },
+      {
+        "title": "Make-up and styling for a lookbook",
+        "year": "2021"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "james-whitfield",
+    "displayName": "James Whitfield",
+    "category": "fashion-models",
+    "location": "New York",
+    "summary": "Menswear and tailoring model with runway and campaign experience.",
+    "biography": [
+      "James has worked professionally for 6 years. Menswear and tailoring model with runway and campaign experience. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 6,
+    "skills": [
+      "Runway",
+      "Editorial",
+      "Lookbook"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cover": {
+      "src": "/images/profiles/james-whitfield/cover.svg",
+      "alt": "James Whitfield, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/james-whitfield/1.svg",
+        "alt": "James Whitfield, portfolio image 1",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/james-whitfield/2.svg",
+        "alt": "James Whitfield, portfolio image 2",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "src": "/images/profiles/james-whitfield/3.svg",
+        "alt": "James Whitfield, portfolio image 3",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/james-whitfield/4.svg",
+        "alt": "James Whitfield, portfolio image 4",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "experience": [
+      {
+        "title": "Runway, seasonal ready-to-wear presentation",
+        "year": "2025"
+      },
+      {
+        "title": "Editorial story for an independent fashion magazine",
+        "year": "2024"
+      },
+      {
+        "title": "Lookbook for a contemporary label",
+        "year": "2023"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "aiko-tanaka",
+    "displayName": "Aiko Tanaka",
+    "category": "commercial-models",
+    "location": "Tokyo",
+    "summary": "Commercial model for beauty, technology and travel advertising.",
+    "biography": [
+      "Aiko has worked professionally for 4 years. Commercial model for beauty, technology and travel advertising. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 4,
+    "skills": [
+      "Lifestyle",
+      "Print",
+      "Catalogue"
     ],
     "languages": [
       "Japanese",
       "English"
     ],
-    "featured": true
-  },
-  {
-    "slug": "isabel-reyes",
-    "displayName": "Isabel Reyes",
-    "discipline": "Fashion & Commercial",
-    "summary": "A versatile fashion and commercial model with a warm, expressive presence on camera and set.",
-    "biography": [
-      "Isabel grew up in Seville and began modelling while studying literature. She is known for her ease in front of the camera and for bringing warmth to fashion and commercial work alike."
-    ],
     "cover": {
-      "src": "/images/profiles/isabel-reyes/cover.svg",
-      "alt": "Isabel Reyes, portfolio cover portrait in soft studio light"
+      "src": "/images/profiles/aiko-tanaka/cover.svg",
+      "alt": "Aiko Tanaka, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
     },
     "gallery": [
       {
-        "src": "/images/profiles/isabel-reyes/1.svg",
-        "alt": "Isabel Reyes: studio portrait in directional light",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/aiko-tanaka/1.svg",
+        "alt": "Aiko Tanaka, portfolio image 1",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/isabel-reyes/2.svg",
-        "alt": "Isabel Reyes: three-quarter portrait against a dark backdrop",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/aiko-tanaka/2.svg",
+        "alt": "Aiko Tanaka, portfolio image 2",
+        "width": 800,
+        "height": 800
       },
       {
-        "src": "/images/profiles/isabel-reyes/3.svg",
-        "alt": "Isabel Reyes: square-format close portrait",
-        "width": 900,
-        "height": 900
+        "src": "/images/profiles/aiko-tanaka/3.svg",
+        "alt": "Aiko Tanaka, portfolio image 3",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "/images/profiles/isabel-reyes/4.svg",
-        "alt": "Isabel Reyes: editorial portrait with soft shadow",
-        "width": 900,
-        "height": 1125
-      },
-      {
-        "src": "/images/profiles/isabel-reyes/5.svg",
-        "alt": "Isabel Reyes: portrait study in warm tones",
-        "width": 900,
-        "height": 1125
+        "src": "/images/profiles/aiko-tanaka/4.svg",
+        "alt": "Aiko Tanaka, portfolio image 4",
+        "width": 800,
+        "height": 800
       }
     ],
     "experience": [
       {
-        "title": "Seasonal campaign for a Mediterranean resort-wear label",
-        "year": "2024"
+        "title": "Print campaign for a national retailer",
+        "year": "2025"
       },
       {
-        "title": "Jewellery editorial, independent goldsmith",
+        "title": "Lifestyle shoot for a travel brand",
         "year": "2023"
       },
       {
-        "title": "E-commerce and lookbook, contemporary womenswear",
-        "year": "2022"
+        "title": "Catalogue for an outdoor clothing company",
+        "year": "2021"
       }
     ],
-    "languages": [
-      "Spanish",
-      "English",
-      "Portuguese"
-    ],
     "featured": true
+  },
+  {
+    "slug": "noah-williams",
+    "displayName": "Noah Williams",
+    "category": "actors",
+    "location": "Sydney",
+    "summary": "Actor and voice performer for television, commercials and audiobooks.",
+    "biography": [
+      "Noah has worked professionally for 10 years. Actor and voice performer for television, commercials and audiobooks. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 10,
+    "skills": [
+      "Screen",
+      "Stage",
+      "Voice-over"
+    ],
+    "languages": [
+      "English"
+    ],
+    "cover": {
+      "src": "/images/profiles/noah-williams/cover.svg",
+      "alt": "Noah Williams, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/noah-williams/1.svg",
+        "alt": "Noah Williams, portfolio image 1",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/noah-williams/2.svg",
+        "alt": "Noah Williams, portfolio image 2",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "src": "/images/profiles/noah-williams/3.svg",
+        "alt": "Noah Williams, portfolio image 3",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/noah-williams/4.svg",
+        "alt": "Noah Williams, portfolio image 4",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "experience": [
+      {
+        "title": "Supporting role, regional theatre production",
+        "year": "2025"
+      },
+      {
+        "title": "Featured role in a short film",
+        "year": "2024"
+      },
+      {
+        "title": "Voice-over for an educational series",
+        "year": "2023"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "slug": "amina-yusuf",
+    "displayName": "Amina Yusuf",
+    "category": "presenters",
+    "location": "Nairobi",
+    "summary": "Presenter and moderator for panels, award evenings and online events.",
+    "biography": [
+      "Amina has worked professionally for 7 years. Presenter and moderator for panels, award evenings and online events. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 7,
+    "skills": [
+      "Live events",
+      "Panels",
+      "Broadcast"
+    ],
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "cover": {
+      "src": "/images/profiles/amina-yusuf/cover.svg",
+      "alt": "Amina Yusuf, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/amina-yusuf/1.svg",
+        "alt": "Amina Yusuf, portfolio image 1",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/amina-yusuf/2.svg",
+        "alt": "Amina Yusuf, portfolio image 2",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "src": "/images/profiles/amina-yusuf/3.svg",
+        "alt": "Amina Yusuf, portfolio image 3",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/amina-yusuf/4.svg",
+        "alt": "Amina Yusuf, portfolio image 4",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "experience": [
+      {
+        "title": "Host, annual industry conference",
+        "year": "2025"
+      },
+      {
+        "title": "Moderator, live-streamed panel series",
+        "year": "2023"
+      },
+      {
+        "title": "Presenter, community radio segment",
+        "year": "2021"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "slug": "elena-popescu",
+    "displayName": "Elena Popescu",
+    "category": "photographers",
+    "location": "Bucharest",
+    "summary": "Product and lookbook photographer with an in-house studio practice.",
+    "biography": [
+      "Elena has worked professionally for 8 years. Product and lookbook photographer with an in-house studio practice. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 8,
+    "skills": [
+      "Portrait",
+      "Fashion",
+      "Product"
+    ],
+    "languages": [
+      "Romanian",
+      "English",
+      "Italian"
+    ],
+    "cover": {
+      "src": "/images/profiles/elena-popescu/cover.svg",
+      "alt": "Elena Popescu, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/elena-popescu/1.svg",
+        "alt": "Elena Popescu, portfolio image 1",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/elena-popescu/2.svg",
+        "alt": "Elena Popescu, portfolio image 2",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "src": "/images/profiles/elena-popescu/3.svg",
+        "alt": "Elena Popescu, portfolio image 3",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/elena-popescu/4.svg",
+        "alt": "Elena Popescu, portfolio image 4",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "experience": [
+      {
+        "title": "Portrait series for a cultural publication",
+        "year": "2025"
+      },
+      {
+        "title": "Campaign imagery for a footwear label",
+        "year": "2024"
+      },
+      {
+        "title": "Group exhibition of studio portraits",
+        "year": "2023"
+      }
+    ],
+    "featured": false
+  },
+  {
+    "slug": "lea-dubois",
+    "displayName": "Léa Dubois",
+    "category": "stylists",
+    "location": "Paris",
+    "summary": "Make-up artist for editorial, bridal and on-set film work.",
+    "biography": [
+      "Léa has worked professionally for 12 years. Make-up artist for editorial, bridal and on-set film work. This is a fictional sample profile used to demonstrate the directory layout."
+    ],
+    "yearsExperience": 12,
+    "skills": [
+      "Wardrobe",
+      "Make-up",
+      "On-set"
+    ],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "cover": {
+      "src": "/images/profiles/lea-dubois/cover.svg",
+      "alt": "Léa Dubois, profile photo against a plain studio backdrop",
+      "width": 800,
+      "height": 1000
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/lea-dubois/1.svg",
+        "alt": "Léa Dubois, portfolio image 1",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/lea-dubois/2.svg",
+        "alt": "Léa Dubois, portfolio image 2",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "src": "/images/profiles/lea-dubois/3.svg",
+        "alt": "Léa Dubois, portfolio image 3",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "/images/profiles/lea-dubois/4.svg",
+        "alt": "Léa Dubois, portfolio image 4",
+        "width": 800,
+        "height": 800
+      }
+    ],
+    "experience": [
+      {
+        "title": "Wardrobe styling for a short film",
+        "year": "2025"
+      },
+      {
+        "title": "Editorial styling, quarterly magazine",
+        "year": "2023"
+      },
+      {
+        "title": "Make-up and styling for a lookbook",
+        "year": "2021"
+      }
+    ],
+    "featured": false
   }
 ]

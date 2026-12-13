@@ -19,7 +19,7 @@ paths. Ready-made configuration is included for common hosts.
 server {
   listen 80;
   server_name example.com;
-  root /var/www/maison/dist;
+  root /var/www/folio-directory/dist;
   location / { try_files $uri $uri/ /index.html; }
   location /assets/ { expires 1y; add_header Cache-Control "public, immutable"; }
 }

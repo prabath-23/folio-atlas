@@ -1,41 +1,37 @@
 <script setup lang="ts">
-import { ArrowRight } from 'lucide-vue-next'
-import SmartImage from './SmartImage.vue'
-import { site } from '@/content'
-const hero = site.hero
+import { ref } from 'vue'
+import { useRouter } from 'vue-router'
+import { Search } from 'lucide-vue-next'
+import { asset, categories, site } from '@/content'
+
+const q = ref('')
+const router = useRouter()
+const submit = () => router.push({ path: '/profiles', query: q.value.trim() ? { q: q.value.trim() } : {} })
 </script>
 
 <template>
-  <section class="relative pt-28 lg:pt-36" aria-labelledby="hero-title">
-    <div class="container-editorial grid gap-10 md:grid-cols-12 md:gap-8 lg:gap-12">
-      <div class="flex flex-col justify-between gap-10 md:col-span-7 md:py-6">
-        <div>
-          <p class="eyebrow hero-rise" style="--d: 0ms">{{ hero.eyebrow }}</p>
-          <h1 id="hero-title" class="display-xl mt-8 max-w-[11ch] hero-rise text-balance" style="--d: 120ms">{{ hero.headline }}</h1>
-        </div>
-        <div class="grid gap-8 hero-rise lg:grid-cols-7" style="--d: 260ms">
-          <p class="lede max-w-md lg:col-span-4">{{ hero.intro }}</p>
-          <div class="lg:col-span-3 lg:self-end lg:justify-self-end">
-            <RouterLink :to="hero.cta.to" class="btn-line group">
-              {{ hero.cta.label }}
-              <ArrowRight :size="16" :stroke-width="1.25" class="transition-transform duration-500 group-hover:translate-x-1" aria-hidden="true" />
-            </RouterLink>
+  <section class="relative isolate overflow-hidden bg-night" aria-labelledby="hero-title">
+    <img :src="asset(site.hero.image.src)" :alt="site.hero.image.alt" fetchpriority="high" class="absolute inset-0 -z-10 h-full w-full object-cover object-[70%_center]" />
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-night/85 to-night/60 md:bg-gradient-to-r md:from-night/90 md:via-night/70 md:to-night/20" aria-hidden="true" />
+    <div class="container-site py-16 sm:py-20 lg:py-28">
+      <div class="max-w-2xl">
+        <p class="eyebrow !text-accent">{{ site.hero.eyebrow }}</p>
+        <h1 id="hero-title" class="h1 mt-3 !text-white text-balance">{{ site.hero.headline }}</h1>
+        <p class="mt-4 max-w-xl text-base text-gray-200 sm:text-lg">{{ site.hero.intro }}</p>
+        <form role="search" class="mt-7 flex flex-col gap-2 rounded-2xl bg-white p-2 shadow-lg sm:flex-row sm:rounded-full" @submit.prevent="submit">
+          <label for="hero-q" class="sr-only">Search profiles</label>
+          <div class="flex flex-1 items-center gap-2 px-3">
+            <Search :size="18" class="shrink-0 text-muted" aria-hidden="true" />
+            <input id="hero-q" v-model="q" type="search" :placeholder="site.hero.searchPlaceholder" class="w-full bg-transparent py-2 text-base text-ink outline-none placeholder:text-muted" />
           </div>
-        </div>
+          <button type="submit" class="btn-primary">Search</button>
+        </form>
+        <ul class="mt-5 flex flex-wrap gap-2" aria-label="Popular categories">
+          <li v-for="c in categories" :key="c.slug">
+            <RouterLink :to="`/categories/${c.slug}`" class="inline-block rounded-full border border-white/30 px-3 py-1 text-xs font-medium text-white hover:bg-white hover:text-ink">{{ c.name }}</RouterLink>
+          </li>
+        </ul>
       </div>
-      <figure class="hero-image md:col-span-5">
-        <SmartImage :image="hero.image" ratio="4 / 5" eager sizes="(min-width: 768px) 42vw, 100vw" />
-        <figcaption class="mt-4 flex justify-between text-xs uppercase tracking-[0.2em] text-mute">
-          <span>{{ hero.caption }}</span><span class="text-gold">{{ site.brand.established }}</span>
-        </figcaption>
-      </figure>
     </div>
   </section>
 </template>
-
-<style scoped>
-.hero-rise { animation: rise 1.3s var(--ease-editorial) both; animation-delay: var(--d); }
-.hero-image { animation: unveil 1.8s var(--ease-editorial) both; animation-delay: 150ms; }
-@keyframes rise { from { opacity: 0; transform: translateY(24px); } }
-@keyframes unveil { from { opacity: 0; clip-path: inset(8% 0 0 0); } to { opacity: 1; clip-path: inset(0); } }
-</style>

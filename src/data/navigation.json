@@ -1,12 +1,14 @@
 {
   "primary": [
     { "label": "Home", "to": "/" },
-    { "label": "Portfolio", "to": "/portfolio" },
-    { "label": "About", "to": "/about" }
+    { "label": "Profiles", "to": "/profiles" },
+    { "label": "Categories", "to": "/categories" },
+    { "label": "About", "to": "/about" },
+    { "label": "FAQ", "to": "/about#faq" }
   ],
   "legal": [
     { "label": "Privacy policy", "to": "/legal/privacy" },
-    { "label": "Terms and conditions", "to": "/legal/terms" },
-    { "label": "Content removal policy", "to": "/legal/content-removal" }
+    { "label": "Terms of use", "to": "/legal/terms" },
+    { "label": "Content removal", "to": "/legal/content-removal" }
   ]
 }

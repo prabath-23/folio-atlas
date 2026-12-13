@@ -1,21 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
   <defs>
-    <radialGradient id="l45" cx="36.12779036629945%" cy="18%" r="85%">
-      <stop offset="0" stop-color="#3d3a38"/><stop offset="1" stop-color="#18181a"/>
-    </radialGradient>
-    <linearGradient id="f45" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a39787" stop-opacity=".9"/><stop offset=".55" stop-color="#3d3a38"/><stop offset="1" stop-color="#18181a"/>
-    </linearGradient>
-    <filter id="g45"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0"/></filter>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6ea"/><stop offset="1" stop-color="#b9c6ce"/></linearGradient>
+    <radialGradient id="l" cx="38.63181463442743%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
   </defs>
-  <rect width="100%" height="100%" fill="url(#l45)"/>
-  <rect x="54" y="36" width="792" height="828" fill="none" stroke="#a39787" stroke-opacity=".12"/>
-  <g transform="rotate(-2.3 396.7576917260885 315.46123309805984)" fill="url(#f45)">
-      <ellipse cx="396.7576917260885" cy="315.46123309805984" rx="93.5046878357185" ry="117.42449170066976"/>
-      <path d="M355.44166686844545 413.3149761819513 L351.0926116202725 500.29608114541037
-        C192.904507323727 532.9139955067076 57.00238438881928 598.1498242293019 40.01461902195581 1125
-        L753.5007644302212 1125 C736.5129990633577 598.1498242293019 600.6108761284501 532.9139955067076 442.4227718319045 500.29608114541037
-        L438.0737165837316 413.3149761819513 Z"/>
-    </g>
-  <rect width="100%" height="100%" filter="url(#g45)"/>
+  <rect width="100%" height="100%" fill="url(#b)"/><rect width="100%" height="100%" fill="url(#l)"/>
+  <g>
+    <path d="M291.1142432597967 272.30769230769226 q0 -124 100.15384615384616 -124 q100.15384615384616 0 100.15384615384616 124 v200.30769230769232 h-200.30769230769232z" fill="#1a1a1a"/>
+    <rect x="351.2065509521044" y="329.5384615384615" width="80.12307692307692" height="104.92307692307693" fill="#e8c3a5"/>
+    <path d="M98.96039710595056 1180 C98.96039710595056 501.23076923076917 186.65270479825827 424.9230769230769 343.5757817213352 415.38461538461536
+      Q391.2680894136429 472.6153846153846 438.96039710595056 415.38461538461536 C595.8834740290275 424.9230769230769 683.5757817213353 501.23076923076917 683.5757817213353 1180Z" fill="#9c7b55"/>
+    <ellipse cx="391.2680894136429" cy="272.30769230769226" rx="78.21538461538461" ry="95.38461538461539" fill="#e8c3a5"/>
+    <path d="M309.23732018287365 262.7692307692307 q0 -100.15384615384616 82.03076923076924 -100.15384615384616 q82.03076923076924 0 82.03076923076924 100.15384615384616 q-47.69230769230769 -52.46153846153847 -164.06153846153848 0z" fill="#1a1a1a"/>
+  </g>
 </svg>

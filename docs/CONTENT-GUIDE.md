@@ -1,80 +1,63 @@
 # Content editing guide
 
-Everything a client normally changes lives in **`src/data/*.json`** and **`public/images/`**.
-No component code needs to be touched. After editing, run `npm run build` and upload `dist/`.
+All editable content is in **`src/data/*.json`** and **`public/images/`**. No component code needs changing.
+After editing run `npm run build` and upload `dist/`. If the build fails, the error names the file and line
+(usually a missing comma or quote).
 
-> JSON tips: keep the double quotes, separate items with commas, and no comma after the last item.
-> If the build fails after an edit, the error message names the file and line.
-
-## Branding and site text — `src/data/site.json`
-
-| Key | What it controls |
+## `site.json` — site-wide text
+| Key | Controls |
 | --- | --- |
-| `brand.name`, `tagline`, `location`, `established` | Logo text, drawer and footer details |
-| `seo.siteUrl` | **Set this to your real domain** (used for canonical and Open Graph URLs) |
-| `seo.defaultTitle`, `titleTemplate`, `description`, `ogImage` | Search and social sharing defaults (`%s` = page name) |
-| `hero` | Home headline, intro, button and hero image |
-| `featured` | Heading text above the featured portfolios |
-| `about` | Agency text, values, privacy & consent commitments, image |
-| `gallery.images` | Home-page masonry gallery |
-| `contact.email` | Agency enquiry email shown in the footer and About page |
-| `footer` | Footer statement and copyright line |
+| `brand` | Site name and tagline (also update `<title>` in `index.html`) |
+| `seo` | **`siteUrl` (set to your domain)**, default title, `%s` title template, description, social image |
+| `hero` | Headline, intro, search placeholder, background image |
+| `categoriesSection`, `featuredSection`, `gallery`, `faqSection` | Home section titles and intros |
+| `infoBlocks.items` | “How it works” cards. `icon`: `user-check`, `image`, `shield` or `trash` |
+| `aboutSplit`, `standardsSplit` | Image-and-text sections (eyebrow, title, paragraphs, tick points, image, button) |
+| `directoryPage`, `categoriesPage`, `aboutPage` | Interior page titles, intros and meta descriptions |
+| `contact`, `footer` | Email address, footer statement and copyright |
 
-Also update the fallback `<title>` and meta tags in `index.html` if you rename the brand.
+## `categories.json`
+`{ "slug", "name", "description", "image": { "src", "alt" } }`. The slug becomes `/categories/<slug>` and is
+what profiles reference in their `category` field. Profile counts are calculated automatically.
 
-## Colours and fonts — `src/styles/main.css`
-
-The `@theme { … }` block at the top holds every design token
-(`--color-ink`, `--color-gold`, `--font-display`, etc.). Change a value there and it updates site-wide.
-To change typefaces, install another Fontsource package and update the imports in `src/main.ts`.
-
-## Navigation — `src/data/navigation.json`
-
-`primary` = header and footer menu, `legal` = policy links. Each item is `{ "label": "...", "to": "/path" }`.
-
-## Profiles — `src/data/profiles.json`
-
-Each profile:
-
+## `profiles.json`
 ```json
 {
-  "slug": "jane-doe",                       // URL: /portfolio/jane-doe (lowercase, hyphens)
-  "displayName": "Jane Doe",                // professional name only
-  "discipline": "Editorial & Beauty",
-  "summary": "One or two sentences for cards.",
+  "slug": "jane-doe",
+  "displayName": "Jane Doe",
+  "category": "actors",
+  "location": "Dublin",
+  "summary": "One sentence shown on the profile header.",
   "biography": ["Paragraph one.", "Paragraph two."],
-  "cover": { "src": "/images/profiles/jane-doe/cover.jpg", "alt": "Describe the photo" },
-  "gallery": [
-    { "src": "/images/profiles/jane-doe/1.jpg", "alt": "Describe the photo", "width": 1600, "height": 2000 }
-  ],
-  "experience": [{ "title": "Campaign for …", "year": "2024" }],
-  "languages": ["English", "French"],
-  "featured": true                           // show on the home page (first six)
+  "yearsExperience": 6,
+  "skills": ["Screen", "Stage"],
+  "languages": ["English", "Irish"],
+  "cover": { "src": "/images/profiles/jane-doe/cover.jpg", "alt": "Describe the photo", "width": 1600, "height": 2000 },
+  "gallery": [{ "src": "/images/profiles/jane-doe/1.jpg", "alt": "Describe the photo", "width": 1600, "height": 2000 }],
+  "experience": [{ "title": "Lead role, short film", "year": "2025" }],
+  "featured": true
 }
 ```
+- File order = display order. The first 8 with `"featured": true` appear on the home page.
+- The city filter is built automatically from `location` values.
+- Publish professional display names only: never legal names, addresses or personal contact details.
 
-- **Add** a profile: copy an existing block, change every field, add its images folder.
-- **Remove** a profile: delete its block (and its image folder). Order in the file = order on the site.
-- Never publish legal names, addresses, phone numbers or personal social accounts.
+## `faq.json`, `navigation.json`, `legal.json`
+- FAQ: list of `{ "question", "answer" }`.
+- Navigation: `primary` (header + footer) and `legal` (policy links), each `{ "label", "to" }`.
+- Legal: `privacy`, `terms`, `content-removal`, each with `title`, `updated` (YYYY-MM-DD) and `sections`.
+  Have these reviewed for your jurisdiction.
 
-## FAQ — `src/data/faq.json`
+## Colours and fonts
+Edit the `@theme { … }` block at the top of `src/styles/main.css` (`--color-primary`, `--color-accent`,
+`--color-surface`, `--radius-card`, `--header-h`, …). Fonts are imported in `src/main.ts`.
 
-A list of `{ "question": "...", "answer": "..." }`.
+## Photographs
+1. JPG or WebP, ~1600px on the long edge, under ~400 KB. Profiles 4:5, categories 4:3, hero ~1920×900.
+2. Save into `public/images/...` and reference as `/images/...` in the JSON.
+3. Write a real `alt` description, and add `width`/`height`.
+4. Optional responsive sizes: `"srcset": "/images/a-800.webp 800w, /images/a-1600.webp 1600w"`.
+5. Social image (`seo.ogImage`): use a 1200×630 JPG; social networks don’t render SVG.
+6. `npm run images` regenerates the placeholder illustrations (it overwrites `public/images`).
 
-## Policy pages — `src/data/legal.json`
-
-Three pages keyed `privacy`, `terms`, `content-removal`, each with `title`, `updated` (YYYY-MM-DD)
-and `sections`. **Have these reviewed by a qualified professional** for your jurisdiction.
-
-## Photographs — `public/images/`
-
-1. Export portrait photos as **JPG or WebP**, around **1600–2000px on the long edge**, under ~400 KB.
-   Recommended ratio for covers and the hero: **4:5** (e.g. 1600×2000).
-2. Put them in `public/images/…` and reference them in the JSON as `/images/…`.
-3. Always write a meaningful `alt` description (what the picture shows, not "photo").
-4. Add `width` and `height` for gallery images so the masonry layout reserves space.
-5. Optional responsive sizes: add a `srcset`, e.g.
-   `"srcset": "/images/a-800.webp 800w, /images/a-1600.webp 1600w"`.
-6. Social preview: replace `ogImage` with a **1200×630 JPG** (social networks do not render SVG).
-
-Only upload photography you own or are licensed to use, of adults who have given written consent.
+Only use images you own or are licensed to use, of adults who have given written consent.

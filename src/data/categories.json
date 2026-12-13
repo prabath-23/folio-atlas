@@ -1,0 +1,8 @@
+[
+  { "slug": "fashion-models", "name": "Fashion models", "description": "Runway, editorial and lookbook models.", "image": { "src": "/images/categories/fashion-models.svg", "alt": "Two models standing against a pale studio backdrop" } },
+  { "slug": "commercial-models", "name": "Commercial models", "description": "Lifestyle, advertising and catalogue work.", "image": { "src": "/images/categories/commercial-models.svg", "alt": "Two people in casual clothing in a bright studio" } },
+  { "slug": "actors", "name": "Actors", "description": "Screen, stage and voice performers.", "image": { "src": "/images/categories/actors.svg", "alt": "Two performers photographed against a grey-blue backdrop" } },
+  { "slug": "presenters", "name": "Presenters & hosts", "description": "Event hosts, presenters and MCs.", "image": { "src": "/images/categories/presenters.svg", "alt": "Two presenters in smart clothing in a studio" } },
+  { "slug": "photographers", "name": "Photographers", "description": "Portrait, fashion and product photographers.", "image": { "src": "/images/categories/photographers.svg", "alt": "Two creatives standing in front of a warm studio backdrop" } },
+  { "slug": "stylists", "name": "Stylists & make-up", "description": "Wardrobe stylists and make-up artists.", "image": { "src": "/images/categories/stylists.svg", "alt": "Two stylists photographed against a lilac backdrop" } }
+]

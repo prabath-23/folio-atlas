@@ -1,89 +1,74 @@
 {
-  "brand": {
-    "name": "Maison Vérité",
-    "shortName": "MV",
-    "tagline": "Talent & Portfolio Management",
-    "established": "2014",
-    "location": "London · Paris · Milan"
-  },
+  "brand": { "name": "Folio Directory", "tagline": "A directory of creative professionals" },
   "seo": {
     "siteUrl": "https://www.example.com",
-    "defaultTitle": "Maison Vérité — Talent & Portfolio Management",
-    "titleTemplate": "%s — Maison Vérité",
-    "description": "An editorial talent agency representing professional adult models for fashion, beauty and commercial photography.",
+    "defaultTitle": "Folio Directory — Profiles of creative professionals",
+    "titleTemplate": "%s | Folio Directory",
+    "description": "Browse profiles of models, actors, presenters, photographers and stylists. An informational directory with portfolios, experience and languages.",
     "ogImage": "/images/site/og.svg",
     "locale": "en_GB"
   },
   "hero": {
-    "eyebrow": "Season XII — Represented Talent",
-    "headline": "Presence, rendered in quiet light.",
-    "intro": "We represent a considered roster of professional models for fashion, beauty and editorial work, and present each of them with the care of a printed monograph.",
-    "cta": { "label": "Explore Portfolio", "to": "/portfolio" },
-    "image": { "src": "/images/site/hero.svg", "alt": "Studio portrait in warm side light, a figure turned three-quarters toward the camera" },
-    "caption": "Elena Varga, studio study"
+    "eyebrow": "Professional profile directory",
+    "headline": "Find creative professionals and view their work",
+    "intro": "Browse portfolios from models, actors, presenters, photographers and stylists. Every profile is published with the person’s consent and can be removed at their request.",
+    "searchPlaceholder": "Search by name, skill or city",
+    "image": { "src": "/images/site/hero.svg", "alt": "Four people standing in a bright photography studio" }
   },
-  "featured": {
-    "eyebrow": "The Roster",
-    "title": "Featured portfolios",
-    "intro": "A selection from our current board. Every portfolio is curated together with the person it represents."
-  },
-  "about": {
-    "eyebrow": "The Agency",
-    "title": "An agency built on consent, craft and discretion.",
-    "body": [
-      "Founded as a small studio practice, Maison Vérité now represents professional adult models across fashion, beauty and commercial photography.",
-      "We work slowly and deliberately. Portfolios are built with the people they portray, reviewed before publication and updated only with their approval."
-    ],
-    "image": { "src": "/images/site/about.svg", "alt": "Portrait study of a model in soft window light against a dark backdrop" },
-    "values": [
-      { "title": "Craft", "text": "Every image is selected for composition, light and honesty: never volume." },
-      { "title": "Respect", "text": "Talent are partners. They approve every photograph and every word published about them." },
-      { "title": "Discretion", "text": "Personal details are never published. Contact is managed only through the agency." }
-    ],
-    "commitments": {
-      "title": "Privacy & consent commitments",
-      "items": [
-        "Everyone represented is a verified adult who has given written consent to appear.",
-        "Each person may withdraw any photograph or their entire portfolio at any time.",
-        "We publish professional display names only, never legal names, addresses or personal contact details.",
-        "Removal requests are acted upon promptly, as described in our content removal policy."
-      ]
-    }
-  },
-  "gallery": {
-    "eyebrow": "Archive",
-    "title": "Recent photography",
-    "intro": "Selected frames from recent studio and location work.",
-    "images": [
-      { "src": "/images/gallery/01.svg", "alt": "Profile portrait with the face turned toward a single light source", "width": 900, "height": 1200 },
-      { "src": "/images/gallery/02.svg", "alt": "Seated portrait in a muted studio setting", "width": 900, "height": 1125 },
-      { "src": "/images/gallery/03.svg", "alt": "Full-length editorial portrait against a deep umber backdrop", "width": 900, "height": 1350 },
-      { "src": "/images/gallery/04.svg", "alt": "Architectural location study with arched colonnade in evening light", "width": 1200, "height": 900 },
-      { "src": "/images/gallery/05.svg", "alt": "Close portrait with soft rim lighting", "width": 900, "height": 1200 },
-      { "src": "/images/gallery/06.svg", "alt": "Square-format beauty study in neutral tones", "width": 900, "height": 900 },
-      { "src": "/images/gallery/07.svg", "alt": "Tall portrait framed by a dark doorway", "width": 900, "height": 1350 },
-      { "src": "/images/gallery/08.svg", "alt": "Three-quarter portrait in warm tungsten light", "width": 900, "height": 1125 },
-      { "src": "/images/gallery/09.svg", "alt": "Location study of stone arches at dusk", "width": 1200, "height": 900 }
+  "categoriesSection": { "title": "Browse by category", "intro": "Six professional categories, each with its own list of profiles." },
+  "featuredSection": { "title": "Featured profiles", "intro": "A selection of profiles recently added or updated." },
+  "infoBlocks": {
+    "title": "How the directory works",
+    "intro": "Folio Directory is informational only. It does not handle bookings, payments or scheduling.",
+    "items": [
+      { "icon": "user-check", "title": "Profiles by consent", "text": "Each profile is created with, and approved by, the person it describes." },
+      { "icon": "image", "title": "Portfolio first", "text": "Profiles show photography, experience, skills and languages in a consistent format." },
+      { "icon": "shield", "title": "Privacy by default", "text": "No legal names, addresses or personal contact details are ever published." },
+      { "icon": "trash", "title": "Removal on request", "text": "Anyone can ask for a photograph or a whole profile to be taken down." }
     ]
   },
-  "faqSection": {
-    "eyebrow": "Questions",
-    "title": "Frequently asked"
+  "aboutSplit": {
+    "eyebrow": "About the directory",
+    "title": "A clear, consistent place to present professional work",
+    "body": [
+      "Folio Directory gives creative professionals a simple, well-organised page for their portfolio. Visitors can browse by category, search by skill or city, and view each person’s work in one place.",
+      "We keep the format deliberately consistent so profiles are easy to compare and easy to keep up to date."
+    ],
+    "points": ["Organised by professional category", "Fast, image-led profile pages", "Simple content updates by the directory team"],
+    "image": { "src": "/images/site/about.svg", "alt": "Three people talking in a bright studio" },
+    "cta": { "label": "About the directory", "to": "/about" }
   },
-  "portfolioPage": {
-    "title": "Portfolio",
-    "intro": "The complete current roster. Select a portfolio to view the full body of work.",
-    "description": "Browse the portfolios of professional models represented by Maison Vérité."
+  "standardsSplit": {
+    "eyebrow": "Privacy & consent",
+    "title": "Published with permission, removed on request",
+    "body": [
+      "Everyone listed is an adult who has given written consent to appear. They approve their photographs and text before publication and can change or withdraw them at any time."
+    ],
+    "points": ["Written consent for every profile", "Professional display names only", "Removal requests handled promptly"],
+    "image": { "src": "/images/site/standards.svg", "alt": "Two people reviewing photographs in a studio" },
+    "cta": { "label": "Content removal policy", "to": "/legal/content-removal" }
   },
-  "aboutPage": {
-    "description": "About Maison Vérité: our values and our commitments to privacy and consent."
+  "gallery": {
+    "title": "From the portfolios",
+    "intro": "Recent images from profiles in the directory.",
+    "images": [
+      { "src": "/images/gallery/01.svg", "alt": "Studio portrait against a pale backdrop", "width": 800, "height": 1000 },
+      { "src": "/images/gallery/02.svg", "alt": "Two people photographed in a studio", "width": 800, "height": 600 },
+      { "src": "/images/gallery/03.svg", "alt": "Square-format portrait in soft light", "width": 800, "height": 800 },
+      { "src": "/images/gallery/04.svg", "alt": "Half-length portrait against a grey-blue backdrop", "width": 800, "height": 1000 },
+      { "src": "/images/gallery/05.svg", "alt": "Two colleagues photographed side by side", "width": 800, "height": 600 },
+      { "src": "/images/gallery/06.svg", "alt": "Portrait against a warm beige backdrop", "width": 800, "height": 1000 },
+      { "src": "/images/gallery/07.svg", "alt": "Portrait in a sage-green studio", "width": 800, "height": 800 },
+      { "src": "/images/gallery/08.svg", "alt": "Two people in a lilac studio setting", "width": 800, "height": 600 }
+    ]
   },
-  "contact": {
-    "email": "studio@example.com",
-    "note": "Professional enquiries only. We do not share personal contact details of the people we represent."
-  },
+  "faqSection": { "title": "Frequently asked questions", "intro": "Answers about profiles, privacy and how the directory works." },
+  "directoryPage": { "title": "All profiles", "intro": "Search and filter every profile in the directory.", "description": "Search profiles of creative professionals by name, skill, category or city." },
+  "categoriesPage": { "title": "Categories", "intro": "Choose a category to see its profiles.", "description": "Browse the directory by professional category." },
+  "aboutPage": { "title": "About Folio Directory", "description": "What Folio Directory is, how profiles are published, and our privacy and consent commitments." },
+  "contact": { "email": "hello@example.com", "note": "For profile updates, removal requests and general questions." },
   "footer": {
-    "statement": "An editorial talent agency representing professional adult models. All people shown have consented to the publication of their work.",
-    "copyright": "Maison Vérité. All rights reserved. Photography remains the property of its respective creators."
+    "statement": "An informational directory of creative professionals. No bookings, payments or scheduling are handled on this website.",
+    "copyright": "Folio Directory. Sample content: all profiles are fictional."
   }
 }
