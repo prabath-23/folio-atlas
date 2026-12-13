@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="l7" cx="71.34701340924948%" cy="18%" r="85%">
+      <stop offset="0" stop-color="#4a4744"/><stop offset="1" stop-color="#1c1c1e"/>
+    </radialGradient>
+    <linearGradient id="f7" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8ab95" stop-opacity=".9"/><stop offset=".55" stop-color="#4a4744"/><stop offset="1" stop-color="#1c1c1e"/>
+    </linearGradient>
+    <filter id="g7"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0"/></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#l7)"/>
+  <rect x="72" y="25.2" width="1056" height="579.6" fill="none" stroke="#b8ab95" stroke-opacity=".12"/>
+  <path d="M36 630 V283.5 a84.00000000000001 84.00000000000001 0 0 1 168.00000000000003 0 V630" fill="url(#f7)" opacity="0.6443940624594688"/><path d="M276 630 V283.5 a84.00000000000001 84.00000000000001 0 0 1 168.00000000000003 0 V630" fill="url(#f7)" opacity="0.5212425365112722"/><path d="M516 630 V283.5 a84.00000000000001 84.00000000000001 0 0 1 168.00000000000003 0 V630" fill="url(#f7)" opacity="0.5275136144831777"/><path d="M756 630 V283.5 a84.00000000000001 84.00000000000001 0 0 1 168.00000000000003 0 V630" fill="url(#f7)" opacity="0.8935748004354537"/><path d="M996 630 V283.5 a84.00000000000001 84.00000000000001 0 0 1 168.00000000000003 0 V630" fill="url(#f7)" opacity="0.889122012630105"/>
+  <rect width="100%" height="100%" filter="url(#g7)"/>
+</svg>

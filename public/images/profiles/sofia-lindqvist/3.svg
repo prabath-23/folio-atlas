@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <radialGradient id="l32" cx="52.91331403888762%" cy="18%" r="85%">
+      <stop offset="0" stop-color="#7a6552"/><stop offset="1" stop-color="#231d1a"/>
+    </radialGradient>
+    <linearGradient id="f32" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0cba8" stop-opacity=".9"/><stop offset=".55" stop-color="#7a6552"/><stop offset="1" stop-color="#231d1a"/>
+    </linearGradient>
+    <filter id="g32"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0"/></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#l32)"/>
+  <rect x="54" y="36" width="792" height="828" fill="none" stroke="#e0cba8" stroke-opacity=".12"/>
+  <g transform="rotate(4.9 395.6694445107132 322.5742901880294)" fill="url(#f32)">
+      <ellipse cx="395.6694445107132" cy="322.5742901880294" rx="89.34484928355552" ry="112.20050840260461"/>
+      <path d="M356.1914878505375 416.0747138568666 L352.0359134652559 499.1862015624996
+        C173.6755730613135 530.353009452112 25.679658761713654 592.6866252313368 7.180169474263664 1125
+        L784.1587195471627 1125 C765.6592302597128 592.6866252313368 617.663315960113 530.353009452112 439.30297555617057 499.1862015624996
+        L435.14740117088894 416.0747138568666 Z"/>
+    </g>
+  <rect width="100%" height="100%" filter="url(#g32)"/>
+</svg>

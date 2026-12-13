@@ -1,0 +1,390 @@
+[
+  {
+    "slug": "elena-varga",
+    "displayName": "Elena Varga",
+    "discipline": "Editorial & Beauty",
+    "summary": "A Budapest-trained dancer turned editorial model, Elena is known for stillness and precise, architectural posing.",
+    "biography": [
+      "Elena began modelling after a decade of contemporary dance training. Her work favours restraint: long holds, minimal movement and a strong sense of line. She works mainly in studio editorial and beauty, and collaborates often with photographers working in natural light."
+    ],
+    "cover": {
+      "src": "/images/profiles/elena-varga/cover.svg",
+      "alt": "Elena Varga, portfolio cover portrait in soft studio light"
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/elena-varga/1.svg",
+        "alt": "Elena Varga: studio portrait in directional light",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/elena-varga/2.svg",
+        "alt": "Elena Varga: three-quarter portrait against a dark backdrop",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/elena-varga/3.svg",
+        "alt": "Elena Varga: square-format close portrait",
+        "width": 900,
+        "height": 900
+      },
+      {
+        "src": "/images/profiles/elena-varga/4.svg",
+        "alt": "Elena Varga: editorial portrait with soft shadow",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/elena-varga/5.svg",
+        "alt": "Elena Varga: portrait study in warm tones",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "experience": [
+      {
+        "title": "Editorial campaign for an independent fashion quarterly",
+        "year": "2024"
+      },
+      {
+        "title": "Beauty lookbook for a skincare atelier",
+        "year": "2023"
+      },
+      {
+        "title": "Runway, emerging designers showcase",
+        "year": "2022"
+      }
+    ],
+    "languages": [
+      "Hungarian",
+      "English",
+      "French"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "amara-okafor",
+    "displayName": "Amara Okafor",
+    "discipline": "Fashion & Runway",
+    "summary": "A Lagos-born runway model whose work spans couture presentations and long-form editorial stories.",
+    "biography": [
+      "Amara studied architecture before signing her first runway contract. She brings an eye for structure to every set, and is sought after for movement-led editorial work and live presentations."
+    ],
+    "cover": {
+      "src": "/images/profiles/amara-okafor/cover.svg",
+      "alt": "Amara Okafor, portfolio cover portrait in soft studio light"
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/amara-okafor/1.svg",
+        "alt": "Amara Okafor: studio portrait in directional light",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/amara-okafor/2.svg",
+        "alt": "Amara Okafor: three-quarter portrait against a dark backdrop",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/amara-okafor/3.svg",
+        "alt": "Amara Okafor: square-format close portrait",
+        "width": 900,
+        "height": 900
+      },
+      {
+        "src": "/images/profiles/amara-okafor/4.svg",
+        "alt": "Amara Okafor: editorial portrait with soft shadow",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/amara-okafor/5.svg",
+        "alt": "Amara Okafor: portrait study in warm tones",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "experience": [
+      {
+        "title": "Couture presentation, independent maison",
+        "year": "2024"
+      },
+      {
+        "title": "Twelve-page editorial story, art & fashion annual",
+        "year": "2023"
+      },
+      {
+        "title": "Seasonal lookbook for a knitwear label",
+        "year": "2022"
+      }
+    ],
+    "languages": [
+      "English",
+      "Yoruba",
+      "Italian"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "lucien-moreau",
+    "displayName": "Lucien Moreau",
+    "discipline": "Menswear & Commercial",
+    "summary": "A former sculptor whose quiet, tactile presence suits tailoring, menswear and fragrance campaigns.",
+    "biography": [
+      "Lucien spent his twenties in a sculpture studio in Lyon. His modelling work leans toward tailoring and slow, considered portraiture, and he is comfortable on location in all weather."
+    ],
+    "cover": {
+      "src": "/images/profiles/lucien-moreau/cover.svg",
+      "alt": "Lucien Moreau, portfolio cover portrait in soft studio light"
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/lucien-moreau/1.svg",
+        "alt": "Lucien Moreau: studio portrait in directional light",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/lucien-moreau/2.svg",
+        "alt": "Lucien Moreau: three-quarter portrait against a dark backdrop",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/lucien-moreau/3.svg",
+        "alt": "Lucien Moreau: square-format close portrait",
+        "width": 900,
+        "height": 900
+      },
+      {
+        "src": "/images/profiles/lucien-moreau/4.svg",
+        "alt": "Lucien Moreau: editorial portrait with soft shadow",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/lucien-moreau/5.svg",
+        "alt": "Lucien Moreau: portrait study in warm tones",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "experience": [
+      {
+        "title": "Tailoring campaign for a heritage menswear house",
+        "year": "2024"
+      },
+      {
+        "title": "Fragrance still-life and portrait series",
+        "year": "2023"
+      },
+      {
+        "title": "Catalogue work for a contemporary outerwear brand",
+        "year": "2021"
+      }
+    ],
+    "languages": [
+      "French",
+      "English"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "sofia-lindqvist",
+    "displayName": "Sofia Lindqvist",
+    "discipline": "Beauty & Lifestyle",
+    "summary": "Stockholm-based and known for natural, unretouched beauty work with a strong documentary sensibility.",
+    "biography": [
+      "Sofia’s work is defined by honesty: minimal retouching, natural light and real texture. She is a frequent collaborator on beauty and lifestyle projects that value authenticity over polish."
+    ],
+    "cover": {
+      "src": "/images/profiles/sofia-lindqvist/cover.svg",
+      "alt": "Sofia Lindqvist, portfolio cover portrait in soft studio light"
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/sofia-lindqvist/1.svg",
+        "alt": "Sofia Lindqvist: studio portrait in directional light",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/sofia-lindqvist/2.svg",
+        "alt": "Sofia Lindqvist: three-quarter portrait against a dark backdrop",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/sofia-lindqvist/3.svg",
+        "alt": "Sofia Lindqvist: square-format close portrait",
+        "width": 900,
+        "height": 900
+      },
+      {
+        "src": "/images/profiles/sofia-lindqvist/4.svg",
+        "alt": "Sofia Lindqvist: editorial portrait with soft shadow",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/sofia-lindqvist/5.svg",
+        "alt": "Sofia Lindqvist: portrait study in warm tones",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "experience": [
+      {
+        "title": "Clean-beauty campaign, Scandinavian skincare brand",
+        "year": "2024"
+      },
+      {
+        "title": "Lifestyle editorial, design & interiors journal",
+        "year": "2023"
+      },
+      {
+        "title": "Hair campaign, independent salon group",
+        "year": "2022"
+      }
+    ],
+    "languages": [
+      "Swedish",
+      "English",
+      "German"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "kenji-arata",
+    "displayName": "Kenji Arata",
+    "discipline": "Editorial & Runway",
+    "summary": "A Tokyo-born model working between runway and conceptual editorial with a graphic, modern silhouette.",
+    "biography": [
+      "Kenji moves easily between the precision of runway and the experimentation of conceptual editorial. He has a background in graphic design and often contributes ideas to the visual direction of a shoot."
+    ],
+    "cover": {
+      "src": "/images/profiles/kenji-arata/cover.svg",
+      "alt": "Kenji Arata, portfolio cover portrait in soft studio light"
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/kenji-arata/1.svg",
+        "alt": "Kenji Arata: studio portrait in directional light",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/kenji-arata/2.svg",
+        "alt": "Kenji Arata: three-quarter portrait against a dark backdrop",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/kenji-arata/3.svg",
+        "alt": "Kenji Arata: square-format close portrait",
+        "width": 900,
+        "height": 900
+      },
+      {
+        "src": "/images/profiles/kenji-arata/4.svg",
+        "alt": "Kenji Arata: editorial portrait with soft shadow",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/kenji-arata/5.svg",
+        "alt": "Kenji Arata: portrait study in warm tones",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "experience": [
+      {
+        "title": "Runway, avant-garde menswear presentation",
+        "year": "2024"
+      },
+      {
+        "title": "Conceptual editorial, contemporary art magazine",
+        "year": "2023"
+      },
+      {
+        "title": "Eyewear campaign for an independent optician",
+        "year": "2022"
+      }
+    ],
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "isabel-reyes",
+    "displayName": "Isabel Reyes",
+    "discipline": "Fashion & Commercial",
+    "summary": "A versatile fashion and commercial model with a warm, expressive presence on camera and set.",
+    "biography": [
+      "Isabel grew up in Seville and began modelling while studying literature. She is known for her ease in front of the camera and for bringing warmth to fashion and commercial work alike."
+    ],
+    "cover": {
+      "src": "/images/profiles/isabel-reyes/cover.svg",
+      "alt": "Isabel Reyes, portfolio cover portrait in soft studio light"
+    },
+    "gallery": [
+      {
+        "src": "/images/profiles/isabel-reyes/1.svg",
+        "alt": "Isabel Reyes: studio portrait in directional light",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/isabel-reyes/2.svg",
+        "alt": "Isabel Reyes: three-quarter portrait against a dark backdrop",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/isabel-reyes/3.svg",
+        "alt": "Isabel Reyes: square-format close portrait",
+        "width": 900,
+        "height": 900
+      },
+      {
+        "src": "/images/profiles/isabel-reyes/4.svg",
+        "alt": "Isabel Reyes: editorial portrait with soft shadow",
+        "width": 900,
+        "height": 1125
+      },
+      {
+        "src": "/images/profiles/isabel-reyes/5.svg",
+        "alt": "Isabel Reyes: portrait study in warm tones",
+        "width": 900,
+        "height": 1125
+      }
+    ],
+    "experience": [
+      {
+        "title": "Seasonal campaign for a Mediterranean resort-wear label",
+        "year": "2024"
+      },
+      {
+        "title": "Jewellery editorial, independent goldsmith",
+        "year": "2023"
+      },
+      {
+        "title": "E-commerce and lookbook, contemporary womenswear",
+        "year": "2022"
+      }
+    ],
+    "languages": [
+      "Spanish",
+      "English",
+      "Portuguese"
+    ],
+    "featured": true
+  }
+]

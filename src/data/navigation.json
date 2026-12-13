@@ -1,0 +1,12 @@
+{
+  "primary": [
+    { "label": "Home", "to": "/" },
+    { "label": "Portfolio", "to": "/portfolio" },
+    { "label": "About", "to": "/about" }
+  ],
+  "legal": [
+    { "label": "Privacy policy", "to": "/legal/privacy" },
+    { "label": "Terms and conditions", "to": "/legal/terms" },
+    { "label": "Content removal policy", "to": "/legal/content-removal" }
+  ]
+}

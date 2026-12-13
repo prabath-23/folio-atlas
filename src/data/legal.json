@@ -1,0 +1,32 @@
+{
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "2026-12-01",
+    "sections": [
+      { "heading": "Overview", "body": "This website is a static portfolio. It does not use accounts, forms, analytics or advertising cookies, and it does not collect personal data from visitors." },
+      { "heading": "People we represent", "body": "We publish only professional display names, biographies, professional experience, languages and approved photography. Legal names, locations and personal contact details are never published." },
+      { "heading": "Hosting logs", "body": "Our hosting provider may keep standard server logs (such as IP address and browser type) for security purposes. These are not used to identify visitors." },
+      { "heading": "Contact", "body": "Questions about privacy can be sent to the agency by email at the address shown in the footer." }
+    ]
+  },
+  "terms": {
+    "title": "Terms and conditions",
+    "updated": "2026-12-01",
+    "sections": [
+      { "heading": "Use of this website", "body": "This website presents the professional portfolios of the people we represent. It is provided for information only." },
+      { "heading": "Photography and copyright", "body": "All photographs remain the property of their respective photographers and subjects. They may not be copied, downloaded for reuse, altered or redistributed without written permission." },
+      { "heading": "No services offered", "body": "This website does not offer bookings, pricing or transactions. Professional enquiries are handled directly by the agency." },
+      { "heading": "Changes", "body": "We may update these terms from time to time. The date above shows when they last changed." }
+    ]
+  },
+  "content-removal": {
+    "title": "Content removal policy",
+    "updated": "2026-12-01",
+    "sections": [
+      { "heading": "Our commitment", "body": "Every person shown on this website has given written consent. Consent can be withdrawn at any time, for any reason." },
+      { "heading": "Represented talent", "body": "Talent may ask us to remove a single photograph, edit any text, or remove their entire portfolio. We act on these requests promptly and without question." },
+      { "heading": "Anyone else", "body": "If you believe you appear in a photograph without your consent, or that content infringes your rights, contact us with a link to the image. We will take the content down while we review the request." },
+      { "heading": "How to request removal", "body": "Email the agency at the address in the footer with the subject line ‘Removal request’ and a link to the page or image concerned." }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "brand": {
+    "name": "Maison Vérité",
+    "shortName": "MV",
+    "tagline": "Talent & Portfolio Management",
+    "established": "2014",
+    "location": "London · Paris · Milan"
+  },
+  "seo": {
+    "siteUrl": "https://www.example.com",
+    "defaultTitle": "Maison Vérité — Talent & Portfolio Management",
+    "titleTemplate": "%s — Maison Vérité",
+    "description": "An editorial talent agency representing professional adult models for fashion, beauty and commercial photography.",
+    "ogImage": "/images/site/og.svg",
+    "locale": "en_GB"
+  },
+  "hero": {
+    "eyebrow": "Season XII — Represented Talent",
+    "headline": "Presence, rendered in quiet light.",
+    "intro": "We represent a considered roster of professional models for fashion, beauty and editorial work, and present each of them with the care of a printed monograph.",
+    "cta": { "label": "Explore Portfolio", "to": "/portfolio" },
+    "image": { "src": "/images/site/hero.svg", "alt": "Studio portrait in warm side light, a figure turned three-quarters toward the camera" },
+    "caption": "Elena Varga, studio study"
+  },
+  "featured": {
+    "eyebrow": "The Roster",
+    "title": "Featured portfolios",
+    "intro": "A selection from our current board. Every portfolio is curated together with the person it represents."
+  },
+  "about": {
+    "eyebrow": "The Agency",
+    "title": "An agency built on consent, craft and discretion.",
+    "body": [
+      "Founded as a small studio practice, Maison Vérité now represents professional adult models across fashion, beauty and commercial photography.",
+      "We work slowly and deliberately. Portfolios are built with the people they portray, reviewed before publication and updated only with their approval."
+    ],
+    "image": { "src": "/images/site/about.svg", "alt": "Portrait study of a model in soft window light against a dark backdrop" },
+    "values": [
+      { "title": "Craft", "text": "Every image is selected for composition, light and honesty: never volume." },
+      { "title": "Respect", "text": "Talent are partners. They approve every photograph and every word published about them." },
+      { "title": "Discretion", "text": "Personal details are never published. Contact is managed only through the agency." }
+    ],
+    "commitments": {
+      "title": "Privacy & consent commitments",
+      "items": [
+        "Everyone represented is a verified adult who has given written consent to appear.",
+        "Each person may withdraw any photograph or their entire portfolio at any time.",
+        "We publish professional display names only, never legal names, addresses or personal contact details.",
+        "Removal requests are acted upon promptly, as described in our content removal policy."
+      ]
+    }
+  },
+  "gallery": {
+    "eyebrow": "Archive",
+    "title": "Recent photography",
+    "intro": "Selected frames from recent studio and location work.",
+    "images": [
+      { "src": "/images/gallery/01.svg", "alt": "Profile portrait with the face turned toward a single light source", "width": 900, "height": 1200 },
+      { "src": "/images/gallery/02.svg", "alt": "Seated portrait in a muted studio setting", "width": 900, "height": 1125 },
+      { "src": "/images/gallery/03.svg", "alt": "Full-length editorial portrait against a deep umber backdrop", "width": 900, "height": 1350 },
+      { "src": "/images/gallery/04.svg", "alt": "Architectural location study with arched colonnade in evening light", "width": 1200, "height": 900 },
+      { "src": "/images/gallery/05.svg", "alt": "Close portrait with soft rim lighting", "width": 900, "height": 1200 },
+      { "src": "/images/gallery/06.svg", "alt": "Square-format beauty study in neutral tones", "width": 900, "height": 900 },
+      { "src": "/images/gallery/07.svg", "alt": "Tall portrait framed by a dark doorway", "width": 900, "height": 1350 },
+      { "src": "/images/gallery/08.svg", "alt": "Three-quarter portrait in warm tungsten light", "width": 900, "height": 1125 },
+      { "src": "/images/gallery/09.svg", "alt": "Location study of stone arches at dusk", "width": 1200, "height": 900 }
+    ]
+  },
+  "faqSection": {
+    "eyebrow": "Questions",
+    "title": "Frequently asked"
+  },
+  "portfolioPage": {
+    "title": "Portfolio",
+    "intro": "The complete current roster. Select a portfolio to view the full body of work.",
+    "description": "Browse the portfolios of professional models represented by Maison Vérité."
+  },
+  "aboutPage": {
+    "description": "About Maison Vérité: our values and our commitments to privacy and consent."
+  },
+  "contact": {
+    "email": "studio@example.com",
+    "note": "Professional enquiries only. We do not share personal contact details of the people we represent."
+  },
+  "footer": {
+    "statement": "An editorial talent agency representing professional adult models. All people shown have consented to the publication of their work.",
+    "copyright": "Maison Vérité. All rights reserved. Photography remains the property of its respective creators."
+  }
+}

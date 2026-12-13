@@ -1,0 +1,42 @@
+# Deployment
+
+`npm run build` produces a fully static `dist/` folder. Upload its contents to any static host.
+The site uses clean URLs (`/portfolio/elena-varga`), so the host must serve `index.html` for unknown
+paths. Ready-made configuration is included for common hosts.
+
+| Host | What to do |
+| --- | --- |
+| **Netlify** | Connect the repo (uses `netlify.toml`) or drag `dist/` into the dashboard. `_redirects` is included. |
+| **Vercel** | Import the repo; framework "Vite". `vercel.json` handles rewrites. |
+| **Cloudflare Pages** | Build `npm run build`, output `dist`. `_redirects` is included. |
+| **Apache / cPanel** | Upload `dist/` contents to `public_html`. `.htaccess` is included (needs `mod_rewrite`). |
+| **GitHub Pages** | Deploy `dist/`. `404.html` is generated automatically for deep links. |
+| **Nginx** | See below. |
+
+### Nginx
+
+```nginx
+server {
+  listen 80;
+  server_name example.com;
+  root /var/www/maison/dist;
+  location / { try_files $uri $uri/ /index.html; }
+  location /assets/ { expires 1y; add_header Cache-Control "public, immutable"; }
+}
+```
+
+### Hosting in a sub-folder
+
+```bash
+VITE_BASE=/talent/ npm run build
+```
+
+All routes and image paths adapt automatically. Update `RewriteBase` in `.htaccess` to match.
+
+### Before going live
+
+- [ ] Set `seo.siteUrl` in `src/data/site.json` to the real domain
+- [ ] Replace placeholder images and the `og` image (1200×630 JPG)
+- [ ] Replace `contact.email`
+- [ ] Have the policy pages in `legal.json` reviewed
+- [ ] `npm run build` completes without errors
