@@ -40,3 +40,7 @@ All routes and image paths adapt automatically. Update `RewriteBase` in `.htacce
 - [ ] Replace `contact.email` and verify `contact.whatsapp` with the business owner
 - [ ] Have the policy pages in `legal.json` reviewed
 - [ ] `npm run build` completes without errors
+
+### Live GitHub Pages deployment
+
+The public site at https://test.prabath.in uses the root of the gh-pages branch of prabath-23/folio-atlas. After building, committing and pushing main, run `sh scripts/publish-pages.sh` from the repository root. This publishes only the static build, route entry points and Pages configuration. GitHub automatically deploys updates to gh-pages.
