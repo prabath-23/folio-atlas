@@ -1,74 +1,83 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { Search } from 'lucide-vue-next'
-import PageHeader from '@/components/PageHeader.vue'
+import { Search, ArrowLeft, ArrowRight } from 'lucide-vue-next'
 import ProfileGrid from '@/components/ProfileGrid.vue'
-import { categories, categoryName, profiles, site } from '@/content'
+import { profiles, site } from '@/content'
+import home from '@/data/home.json'
 import { useMeta } from '@/composables/useMeta'
 
-const props = defineProps<{ category?: string }>()
+import { shortlist } from '@/composables/shortlist'
+
 const route = useRoute()
 const router = useRouter()
-
-const cat = computed(() => categories.find((c) => c.slug === props.category))
-const q = computed({
-  get: () => String(route.query.q ?? ''),
-  set: (v) => router.replace({ query: { ...route.query, q: v || undefined } })
-})
-const city = computed({
-  get: () => String(route.query.city ?? ''),
-  set: (v) => router.replace({ query: { ...route.query, city: v || undefined } })
-})
-const cities = [...new Set(profiles.map((p) => p.location))].sort()
+const saved = route.name === 'saved'
+const cities = [...new Set(profiles.map(p => p.location))].sort()
+const q = computed(() => String(route.query.q ?? ''))
+const city = computed(() => String(route.query.city ?? ''))
+const sort = computed(() => Number(route.query.sort) || 0)
+function update(key:string,event:Event) {
+  const value = (event.target as HTMLInputElement).value
+  router.replace({ query: { ...route.query, page:undefined, [key]:value || undefined } })
+}
+const groups = ['all','listings','gallery'] as const
+const group = computed(() => groups.find(key => key === route.query.group) ?? 'all')
+const counts = groups.map(key => profiles.filter(p => key === 'all' || p.collection === key).length)
+const normalize = (text:string) => text.toLowerCase().replace(/[.\s-]/g,'')
 const results = computed(() => {
-  const term = q.value.toLowerCase().trim()
-  return profiles.filter((p) =>
-    (!props.category || p.category === props.category) &&
-    (!city.value || p.location === city.value) &&
-    (!term || [p.displayName, p.location, p.summary, categoryName(p.category), ...p.skills, ...p.languages].join(' ').toLowerCase().includes(term)))
+  const term = normalize(q.value)
+  const list = profiles.filter(p => (!saved || shortlist.value.includes(p.slug)) && (!city.value || p.location === city.value) &&
+    (group.value === 'all' || p.collection === group.value) &&
+    normalize([p.displayName,p.location,p.sourcePath].join(' ')).includes(term))
+  if(sort.value===1) list.sort((a,b)=>a.displayName.localeCompare(b.displayName))
+  if(sort.value===2) list.sort((a,b)=>b.gallery.length-a.gallery.length)
+  return list
 })
-
-useMeta(() => cat.value
-  ? { title: cat.value.name, description: cat.value.description, path: `/categories/${cat.value.slug}` }
-  : { title: site.directoryPage.title, description: site.directoryPage.description, path: '/profiles' })
+const size = 8
+const expanded = computed(() => route.query.view === 'all')
+const pages = computed(() => Math.ceil(results.value.length / size))
+const page = computed(() => Math.max(1,Math.min(pages.value,Math.floor(Number(route.query.page))||1)))
+const visible = computed(() => expanded.value ? results.value : results.value.slice((page.value-1)*size,page.value*size))
+const link = (n:number) => ({query:{...route.query,page:n===1?undefined:n}})
+useMeta({ title: saved ? home.saved : site.directoryPage.title, description: site.directoryPage.description, path: route.path })
 </script>
-
 <template>
-  <PageHeader :title="cat ? cat.name : site.directoryPage.title" :intro="cat ? cat.description : site.directoryPage.intro"
-    :crumbs="cat ? [{ label: 'Categories', to: '/categories' }, { label: cat.name }] : [{ label: 'Profiles' }]">
-    <form role="search" class="mt-6 grid gap-3 sm:grid-cols-[1fr_auto] md:max-w-2xl" @submit.prevent>
-      <div class="flex items-center gap-2 rounded-full border border-line bg-white px-4">
-        <Search :size="18" class="text-muted" aria-hidden="true" />
-        <label for="q" class="sr-only">Search profiles</label>
-        <input id="q" v-model.lazy="q" type="search" placeholder="Name, skill or language" class="w-full bg-transparent py-2.5 outline-none placeholder:text-muted" @input="q = ($event.target as HTMLInputElement).value" />
-      </div>
-      <label for="city" class="sr-only">Filter by city</label>
-      <select id="city" v-model="city" class="rounded-full border border-line bg-white px-4 py-2.5 text-sm">
-        <option value="">All cities</option>
-        <option v-for="c in cities" :key="c" :value="c">{{ c }}</option>
-      </select>
-    </form>
-    <ul class="mt-5 flex flex-wrap gap-2" aria-label="Categories">
-      <li><RouterLink :to="{ path: '/profiles', query: route.query }" class="filter" :class="!category && 'filter-on'">All</RouterLink></li>
-      <li v-for="c in categories" :key="c.slug"><RouterLink :to="{ path: `/categories/${c.slug}`, query: route.query }" class="filter" :class="category === c.slug && 'filter-on'">{{ c.name }}</RouterLink></li>
-    </ul>
-  </PageHeader>
-
-  <section class="section !pt-8" aria-label="Results">
-    <div class="container-site">
-      <p class="mb-5 text-sm text-muted" aria-live="polite">{{ results.length }} {{ results.length === 1 ? 'profile' : 'profiles' }}</p>
-      <ProfileGrid v-if="results.length" :profiles="results" heading-level="h2" />
-      <div v-else class="rounded-card border border-dashed border-line p-10 text-center">
-        <p class="font-semibold text-ink">No profiles match these filters.</p>
-        <RouterLink :to="category ? `/categories/${category}` : '/profiles'" class="btn-outline mt-4">Clear filters</RouterLink>
-      </div>
+  <section class="container-site inner-page">
+    <div class="row-heading">
+      <h1 v-if="saved">{{ home.saved }}</h1>
+      <h1 v-else>{{ home.galleryLead }} <i>{{ home.galleryAccent }}</i></h1>
+      <small aria-live="polite">{{ results.length }} {{ site.hero.metrics[0] }}</small>
     </div>
+    <p v-if="saved && shortlist.length" class="saved-note">{{ home.savedNote }}</p>
+    <nav v-if="!saved" class="collections" :aria-label="home.gallery">
+      <RouterLink v-for="(key,i) in groups" :key="key" :class="{chosen:group===key}"
+        :to="{query:{group:i ? key : undefined,view:route.query.view}}">{{ home.groups[key] }} <span>{{ counts[i] }}</span></RouterLink>
+      <RouterLink v-if="pages>1" class="view-toggle" :to="{query:{...route.query,page:undefined,view:expanded ? undefined : 'all'}}">{{ expanded ? home.paginate : home.showAll }}</RouterLink>
+    </nav>
+    <div v-if="!saved || shortlist.length" class="filters" role="search">
+      <label><Search :size="19" /><input type="search" :value="q" :aria-label="home.profileSearch" :placeholder="home.profileSearch" @input="update('q',$event)" /></label>
+      <select :aria-label="home.any" :value="city" @change="update('city',$event)">
+        <option value="">{{ home.any }}</option><option v-for="c in cities" :key="c">{{ c }}</option>
+      </select>
+      <select :aria-label="home.sort" :value="sort" @change="update('sort',$event)">
+        <option v-for="(s,i) in home.sorts" :key="s" :value="i">{{ s }}</option>
+      </select>
+    </div>
+    <ProfileGrid v-if="visible.length" :profiles="visible" heading-level="h2" />
+    <div v-else-if="saved && !shortlist.length" class="empty-state">
+      <p>{{ home.empty }}</p><RouterLink to="/profiles" class="primary-action">{{ home.browse }} <ArrowRight :size="18"/></RouterLink>
+    </div>
+    <div v-else class="py-16 text-center">{{ home.noResults }} <RouterLink class="text-primary" :to="route.path">{{ home.reset }}</RouterLink></div>
+    <nav v-if="pages>1 && !expanded" class="pager">
+      <RouterLink v-if="page>1" :to="link(page-1)" custom v-slot="{ href, navigate }">
+        <a :href="href" :aria-label="home.previous" @click="navigate"><ArrowLeft :size="17"/></a>
+      </RouterLink>
+      <RouterLink v-for="n in pages" :key="n" :to="link(n)" custom v-slot="{ href, navigate }">
+        <a :href="href" :class="{ 'current-page': page === n }" :aria-current="page === n ? 'page' : undefined" @click="navigate">{{ n }}</a>
+      </RouterLink>
+      <RouterLink v-if="page<pages" :to="link(page+1)" custom v-slot="{ href, navigate }">
+        <a :href="href" :aria-label="home.next" @click="navigate"><ArrowRight :size="17"/></a>
+      </RouterLink>
+    </nav>
   </section>
 </template>
-
-<style scoped>
-.filter { display: inline-block; border-radius: 9999px; border: 1px solid var(--color-line); background: #fff; padding: .375rem .875rem; font-size: .8125rem; font-weight: 500; color: var(--color-body); }
-.filter:hover { border-color: var(--color-primary); color: var(--color-primary); }
-.filter-on, .filter-on:hover { background: var(--color-primary); border-color: var(--color-primary); color: #fff; }
-</style>

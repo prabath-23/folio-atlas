@@ -1,14 +1,42 @@
 {
   "primary": [
-    { "label": "Home", "to": "/" },
-    { "label": "Profiles", "to": "/profiles" },
-    { "label": "Categories", "to": "/categories" },
-    { "label": "About", "to": "/about" },
-    { "label": "FAQ", "to": "/about#faq" }
+    {
+      "label": "Home",
+      "to": "/"
+    },
+    {
+      "label": "Gallery",
+      "to": "/profiles"
+    },
+    {
+      "label": "Locations",
+      "to": "/areas"
+    },
+    {
+      "label": "Categories",
+      "to": "/categories"
+    },
+    {
+      "label": "Blog",
+      "to": "/guide"
+    },
+    {
+      "label": "FAQ",
+      "to": "/faq"
+    }
   ],
   "legal": [
-    { "label": "Privacy policy", "to": "/legal/privacy" },
-    { "label": "Terms of use", "to": "/legal/terms" },
-    { "label": "Content removal", "to": "/legal/content-removal" }
+    {
+      "label": "Privacy policy",
+      "to": "/legal/privacy"
+    },
+    {
+      "label": "Terms of use",
+      "to": "/legal/terms"
+    },
+    {
+      "label": "Content removal",
+      "to": "/legal/content-removal"
+    }
   ]
 }

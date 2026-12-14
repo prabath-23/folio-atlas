@@ -13,6 +13,7 @@
     "screenshots": "node scripts/screenshots.mjs"
   },
   "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
     "@fontsource/inter": "^5.3.2",
     "lucide-vue-next": "^1.0.0",
     "vue": "^3.5.47",

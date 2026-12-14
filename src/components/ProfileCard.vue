@@ -1,21 +1,23 @@
 <script setup lang="ts">
-import { MapPin } from 'lucide-vue-next'
-import SmartImage from './SmartImage.vue'
-import { categoryName } from '@/content'
+import { Images, MapPin } from 'lucide-vue-next'
+import SaveProfile from './SaveProfile.vue'
+import { asset } from '@/content'
 import type { Profile } from '@/types/content'
+import home from '@/data/home.json'
 defineProps<{ profile: Profile; headingLevel?: 'h2' | 'h3' }>()
 </script>
-
 <template>
-  <article class="card group relative flex h-full flex-col">
-    <SmartImage :image="profile.cover" ratio="4 / 5" zoom sizes="(min-width: 1024px) 25vw, 50vw" />
-    <div class="flex flex-1 flex-col p-3 sm:p-4">
-      <p class="text-xs font-semibold uppercase tracking-wide text-primary">{{ categoryName(profile.category) }}</p>
-      <component :is="headingLevel ?? 'h3'" class="mt-1 text-base font-bold sm:text-lg">
-        <RouterLink :to="`/profiles/${profile.slug}`" class="after:absolute after:inset-0 group-hover:text-primary">{{ profile.displayName }}</RouterLink>
-      </component>
-      <p class="mt-1 flex items-center gap-1 text-sm text-muted"><MapPin :size="14" aria-hidden="true" />{{ profile.location }}</p>
-      <ul class="mt-3 hidden flex-wrap gap-1.5 lg:flex" aria-label="Skills"><li v-for="s in profile.skills" :key="s" class="chip">{{ s }}</li></ul>
-    </div>
+  <article class="profile-tile">
+    <RouterLink class="portrait-card" :to="'/profiles/'+profile.slug">
+      <div class="portrait-frame">
+        <img :src="asset(profile.cover.src)" :style="{ objectPosition:profile.cover.position }" :alt="profile.cover.alt" loading="lazy" />
+        <span class="photo-count"><Images :size="14" />{{ profile.gallery.length }}<span class="sr-only">{{ home.photos }}</span></span>
+      </div>
+      <div class="portrait-caption">
+        <component :is="headingLevel ?? 'h3'">{{ profile.displayName }}</component>
+        <p><MapPin :size="14" />{{ profile.location }} <span>·</span> {{ profile.age }} {{ home.years }}</p>
+      </div>
+    </RouterLink>
+    <SaveProfile :profile="profile" />
   </article>
 </template>

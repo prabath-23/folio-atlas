@@ -1,46 +1,51 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { nextTick, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import { Menu, Search, X } from 'lucide-vue-next'
-import BrandLogo from './BrandLogo.vue'
+import { Heart, Menu, MessageCircle, X } from 'lucide-vue-next'
 import { navigation } from '@/content'
-
+import { shortlist } from '@/composables/shortlist'
+import BrandLogo from './BrandLogo.vue'
+import home from '@/data/home.json'
 const open = ref(false)
 const route = useRoute()
-const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') open.value = false }
-watch(() => route.fullPath, () => (open.value = false))
-onMounted(() => window.addEventListener('keydown', onKey))
-onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
-const isActive = (to: string) => (to === '/' ? route.path === '/' : route.path.startsWith(to.split('#')[0]) && !to.includes('#'))
+const toggle = ref<HTMLButtonElement>()
+watch(() => route.fullPath, () => open.value = false)
+const links = ref<HTMLElement>()
+async function toggleMenu() {
+  open.value = !open.value
+  await nextTick()
+  if (open.value) links.value?.querySelector('a')?.focus({ preventScroll:true })
+}
+function onFocusOut(event: FocusEvent) {
+  if (event.relatedTarget && !(event.currentTarget as HTMLElement).contains(event.relatedTarget as Node)) {
+    open.value = false
+  }
+}
+function closeMenu() {
+  if (!open.value) return
+  open.value = false
+  toggle.value?.focus()
+}
 </script>
 
 <template>
-  <header class="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur-sm">
-    <div class="container-site flex h-[var(--header-h)] items-center justify-between gap-6">
-      <BrandLogo />
-      <nav aria-label="Primary" class="hidden lg:block">
-        <ul class="flex items-center gap-1">
-          <li v-for="item in navigation.primary" :key="item.to">
-            <RouterLink :to="item.to" class="rounded-full px-3.5 py-2 text-sm font-medium transition-colors hover:bg-surface hover:text-ink"
-              :class="isActive(item.to) ? 'text-primary' : 'text-body'" :aria-current="isActive(item.to) ? 'page' : undefined">{{ item.label }}</RouterLink>
-          </li>
-        </ul>
+  <header class="site-head" :class="{ overlay: route.name === 'home', expanded: open }" @keydown.esc="closeMenu" @focusout="onFocusOut">
+    <div v-if="open" class="menu-shade" @click="closeMenu" aria-hidden="true" />
+    <div class="container-site mast">
+      <BrandLogo @click="open = false" />
+      <nav id="links" ref="links">
+        <RouterLink v-for="link in navigation.primary" :key="link.to" :to="link.to" @click="open = false">{{ link.label }}</RouterLink>
+        <RouterLink class="mobile-search" to="/booking" @click="open = false">{{ home.search }}</RouterLink>
       </nav>
-      <div class="flex items-center gap-2">
-        <RouterLink to="/profiles" class="btn-primary hidden sm:inline-flex"><Search :size="16" aria-hidden="true" />Search profiles</RouterLink>
-        <button type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-surface lg:hidden"
-          :aria-expanded="open" aria-controls="mobile-menu" :aria-label="open ? 'Close menu' : 'Open menu'" @click="open = !open">
-          <X v-if="open" :size="22" /><Menu v-else :size="22" />
+      <div class="mast-actions">
+        <RouterLink @click="open = false" class="saved-link" to="/saved" :aria-label="home.saved + ' (' + shortlist.length + ')'">
+          <Heart :size="21"/><span v-if="shortlist.length">{{ shortlist.length }}</span>
+        </RouterLink>
+        <RouterLink class="search-link" to="/booking"><MessageCircle :size="17" />{{ home.search }}</RouterLink>
+        <button ref="toggle" class="menu-toggle" :aria-label="home.menu" aria-controls="links" :aria-expanded="open" @click="toggleMenu">
+          <X v-if="open" /><Menu v-else />
         </button>
       </div>
     </div>
-    <nav v-show="open" id="mobile-menu" aria-label="Mobile" class="border-t border-line bg-white lg:hidden">
-      <ul class="container-site py-3">
-        <li v-for="item in navigation.primary" :key="item.to">
-          <RouterLink :to="item.to" class="block rounded-lg px-3 py-3 text-base font-medium text-ink hover:bg-surface">{{ item.label }}</RouterLink>
-        </li>
-        <li class="px-3 pt-2 pb-2 sm:hidden"><RouterLink to="/profiles" class="btn-primary w-full"><Search :size="16" aria-hidden="true" />Search profiles</RouterLink></li>
-      </ul>
-    </nav>
   </header>
 </template>

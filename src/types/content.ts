@@ -1,6 +1,7 @@
 export interface ImageAsset {
   src: string
   alt: string
+  position?: string
   width?: number
   height?: number
   /** Optional responsive sources, e.g. "/images/a-800.jpg 800w, /images/a-1600.jpg 1600w" */
@@ -8,21 +9,17 @@ export interface ImageAsset {
 }
 export interface NavItem { label: string; to: string }
 export interface ExperienceItem { title: string; year: string }
-export interface Category { slug: string; name: string; description: string; image: ImageAsset }
+export interface Category { slug: string; name: string; description: string; image: ImageAsset; detail: string; portrait: ImageAsset }
 export interface Profile {
   slug: string
   displayName: string
-  category: string
+  age: number
+  nationality?: string
+  collection: 'listings' | 'gallery'
+  sourcePath?: string
   location: string
-  summary: string
-  biography: string[]
-  yearsExperience: number
-  skills: string[]
-  languages: string[]
   cover: ImageAsset
   gallery: ImageAsset[]
-  experience: ExperienceItem[]
-  featured: boolean
 }
 export interface FaqItem { question: string; answer: string }
 export interface LegalSection { heading: string; body: string }

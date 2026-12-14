@@ -1,8 +1,114 @@
 [
-  { "slug": "fashion-models", "name": "Fashion models", "description": "Runway, editorial and lookbook models.", "image": { "src": "/images/categories/fashion-models.svg", "alt": "Two models standing against a pale studio backdrop" } },
-  { "slug": "commercial-models", "name": "Commercial models", "description": "Lifestyle, advertising and catalogue work.", "image": { "src": "/images/categories/commercial-models.svg", "alt": "Two people in casual clothing in a bright studio" } },
-  { "slug": "actors", "name": "Actors", "description": "Screen, stage and voice performers.", "image": { "src": "/images/categories/actors.svg", "alt": "Two performers photographed against a grey-blue backdrop" } },
-  { "slug": "presenters", "name": "Presenters & hosts", "description": "Event hosts, presenters and MCs.", "image": { "src": "/images/categories/presenters.svg", "alt": "Two presenters in smart clothing in a studio" } },
-  { "slug": "photographers", "name": "Photographers", "description": "Portrait, fashion and product photographers.", "image": { "src": "/images/categories/photographers.svg", "alt": "Two creatives standing in front of a warm studio backdrop" } },
-  { "slug": "stylists", "name": "Stylists & make-up", "description": "Wardrobe stylists and make-up artists.", "image": { "src": "/images/categories/stylists.svg", "alt": "Two stylists photographed against a lilac backdrop" } }
+  {
+    "slug": "young-adults",
+    "name": "Young adult escorts",
+    "description": "Our directory is for adults aged 18 and over.",
+    "image": {
+      "src": "/images/collection/editorial/db309931e76223.webp",
+      "alt": ""
+    },
+    "detail": "Each profile shows a listed age alongside the photos. We haven’t independently verified ages. Appearance alone cannot establish age.",
+    "portrait": {
+      "src": "/images/collection/editorial/50b4b52d88973f.avif",
+      "alt": ""
+    }
+  },
+  {
+    "slug": "housewife",
+    "name": "Housewife escorts",
+    "description": "Mature company and a relaxed, conversational style.",
+    "image": {
+      "src": "/images/photos/13.webp",
+      "alt": ""
+    },
+    "detail": "We use this category to describe the easy pace of the conversation. It says nothing about a person’s marital status or family life.",
+    "portrait": {
+      "src": "/images/collection/editorial/bf4d074b98d6fc.avif",
+      "alt": ""
+    }
+  },
+  {
+    "slug": "russian",
+    "name": "Russian escorts",
+    "description": "International profiles in our Chennai collection.",
+    "image": {
+      "src": "/images/photos/14.webp",
+      "alt": ""
+    },
+    "detail": "English is often used for enquiries. If you prefer to speak Russian or another language, ask which languages the person speaks.",
+    "portrait": {
+      "src": "/images/collection/editorial/0371278a7099c3.avif",
+      "alt": ""
+    }
+  },
+  {
+    "slug": "independent",
+    "name": "Independent escorts",
+    "description": "Direct communication and a personally managed schedule.",
+    "image": {
+      "src": "/images/collection/editorial/04c6dc316ab3df.jpg",
+      "alt": ""
+    },
+    "detail": "Independent escorts generally handle their own messages and availability. With an agency, one coordinator may manage several schedules.",
+    "portrait": {
+      "src": "/images/collection/editorial/d04d856598a66b.avif",
+      "alt": ""
+    }
+  },
+  {
+    "slug": "tamil",
+    "name": "Tamil escorts",
+    "description": "Conversation in Tamil and a local perspective on Chennai.",
+    "image": {
+      "src": "/images/photos/16.webp",
+      "alt": ""
+    },
+    "detail": "Whether you live here or are returning after time away, speaking Tamil can make conversation feel familiar from the first hello.",
+    "portrait": {
+      "src": "/images/collection/editorial/90a24cc2a49099.avif",
+      "alt": ""
+    }
+  },
+  {
+    "slug": "celebrity",
+    "name": "Celebrity escorts",
+    "description": "Portraits inspired by film premieres and magazine shoots.",
+    "image": {
+      "src": "/images/collection/editorial/49484cf17dcfe9.webp",
+      "alt": ""
+    },
+    "detail": "We use this category for a polished, camera-ready style. It carries no claim of fame or screen credits.",
+    "portrait": {
+      "src": "/images/collection/editorial/3660ee379909a7.avif",
+      "alt": ""
+    }
+  },
+  {
+    "slug": "mallu",
+    "name": "Mallu escorts",
+    "description": "Malayalam conversation and a connection to Kerala.",
+    "image": {
+      "src": "/images/photos/18.webp",
+      "alt": ""
+    },
+    "detail": "Our Chennai collection includes a category for people who feel most at home speaking Malayalam. Check each profile separately for its location.",
+    "portrait": {
+      "src": "/images/collection/editorial/39f974bd77756b.avif",
+      "alt": ""
+    }
+  },
+  {
+    "slug": "model",
+    "name": "Model escorts",
+    "description": "Fashion, runway and editorial photography.",
+    "image": {
+      "src": "/images/photos/19.webp",
+      "alt": ""
+    },
+    "detail": "These galleries often feature studio lighting and professionally styled portraits. Check when a portfolio was photographed if you want to compare it with a recent picture.",
+    "portrait": {
+      "src": "/images/collection/editorial/85a1dbdafa9e49.avif",
+      "alt": ""
+    }
+  }
 ]

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import PageHeader from '@/components/PageHeader.vue'
-import { legal, navigation } from '@/content'
+import { legal, navigation, site } from '@/content'
 import { useMeta } from '@/composables/useMeta'
 
 const props = defineProps<{ page: string }>()
@@ -26,6 +26,7 @@ useMeta(() => ({ title: doc.value.title, description: doc.value.sections[0]?.bod
           <h2 class="text-xl font-bold">{{ s.heading }}</h2>
           <p class="mt-2">{{ s.body }}</p>
         </section>
+        <a :href="`mailto:${site.contact.email}`" class="text-primary">{{ site.contact.email }}</a>
       </article>
     </div>
   </div>

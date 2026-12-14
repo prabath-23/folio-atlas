@@ -1,0 +1,48 @@
+{
+  "title": "Booking & rates",
+  "intro": "Use our Chennai rate guide to plan your budget. The total can vary with the profile, time, travel distance and venue.",
+  "occasion": "Enquiry about",
+  "area": "Area",
+  "date": "Preferred date",
+  "duration": "Duration",
+  "durations": [
+    "1 hour",
+    "2 hours",
+    "3 hours",
+    "4 hours",
+    "To be discussed"
+  ],
+  "price": "WhatsApp enquiry",
+  "terms": "For general questions and adult social companionship enquiries. Your saved profiles stay private.",
+  "action": "Enquire on WhatsApp",
+  "privacy": "WhatsApp will open with an editable draft. You decide whether to send it. This does not confirm a booking.",
+  "message": "Hello Folio Atlas, I’m getting in touch about {occasion}. My preferred area is {area}, Chennai. Date: {date}. Duration: {duration}. Could you share the details?",
+  "image": {
+    "src": "/images/collection/editorial/f4ebe97080bb95.avif",
+    "alt": "Woman smiling in a street café"
+  },
+  "rates": [
+    [
+      "One session",
+      "₹10,000 – ₹15,000"
+    ],
+    [
+      "Two sessions",
+      "₹20,000 – ₹30,000"
+    ],
+    [
+      "Three sessions",
+      "₹30,000 – ₹45,000"
+    ],
+    [
+      "Full night",
+      "₹35,000 – ₹50,000"
+    ]
+  ],
+  "note": "These ranges are estimates. Confirm the full amount and payment terms before you agree.",
+  "topics": [
+    "General information",
+    "Social companionship",
+    "Privacy and profile updates"
+  ]
+}

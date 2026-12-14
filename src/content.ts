@@ -13,9 +13,6 @@ export const categories = categoriesJson as Category[]
 export const faq = faqJson as FaqItem[]
 export const legal = legalJson as Record<string, LegalPage>
 
-export const categoryName = (slug: string) => categories.find((c) => c.slug === slug)?.name ?? slug
-export const profilesIn = (slug: string) => profiles.filter((p) => p.category === slug)
-
 /** Resolves a /public path against the deployment base (supports sub-folder hosting). */
 export function asset(path: string): string {
   if (/^(https?:)?\/\//.test(path)) return path

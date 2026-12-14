@@ -1,74 +1,215 @@
 {
-  "brand": { "name": "Folio Directory", "tagline": "A directory of creative professionals" },
+  "brand": {
+    "name": "Folio Atlas",
+    "tagline": "Chennai escort directory"
+  },
   "seo": {
     "siteUrl": "https://www.example.com",
-    "defaultTitle": "Folio Directory — Profiles of creative professionals",
-    "titleTemplate": "%s | Folio Directory",
-    "description": "Browse profiles of models, actors, presenters, photographers and stylists. An informational directory with portfolios, experience and languages.",
-    "ogImage": "/images/site/og.svg",
+    "defaultTitle": "Chennai Escorts | Folio Atlas",
+    "titleTemplate": "%s | Folio Atlas",
+    "description": "Browse Chennai escort listings and full photo galleries by location. Read about profile checks, private enquiries, rates and payment terms.",
+    "ogImage": "/images/photos/00.webp",
     "locale": "en_GB"
   },
   "hero": {
-    "eyebrow": "Professional profile directory",
-    "headline": "Find creative professionals and view their work",
-    "intro": "Browse portfolios from models, actors, presenters, photographers and stylists. Every profile is published with the person’s consent and can be removed at their request.",
-    "searchPlaceholder": "Search by name, skill or city",
-    "image": { "src": "/images/site/hero.svg", "alt": "Four people standing in a bright photography studio" }
+    "eyebrow": "Private directory · Chennai",
+    "headline": "Chennai",
+    "accent": "Escorts",
+    "intro": "From Egmore to ECR, explore our Chennai escort directory. Open a full gallery, save your favourites and compare rates in private.",
+    "action": "Explore profiles",
+    "date": "December 2026",
+    "metrics": [
+      "Profiles",
+      "Photographs",
+      "Location tags"
+    ],
+    "more": "Booking & rates",
+    "previous": "Previous photograph",
+    "next": "Next photograph",
+    "slides": [
+      {
+        "image": {
+          "src": "/images/photos/00.webp",
+          "alt": "Editorial portrait with a red telephone and warm lamplight"
+        },
+        "label": "After hours",
+        "position": "47% 14%",
+        "mobile": "42% 22%"
+      },
+      {
+        "image": {
+          "src": "/images/photos/01.webp",
+          "alt": "Portrait in warm directional light",
+          "position": "50% 20%"
+        },
+        "label": "Chiaroscuro",
+        "position": "50% 24%",
+        "mobile": "50% 20%"
+      },
+      {
+        "image": {
+          "src": "/images/collection/editorial/3660ee379909a7.avif",
+          "alt": "Portrait in a sunlit restaurant"
+        },
+        "label": "Afternoon light",
+        "position": "50% 9%",
+        "mobile": "50% 18%"
+      }
+    ]
   },
-  "categoriesSection": { "title": "Browse by category", "intro": "Six professional categories, each with its own list of profiles." },
-  "featuredSection": { "title": "Featured profiles", "intro": "A selection of profiles recently added or updated." },
+  "categoriesSection": {
+    "title": "Escort categories",
+    "intro": "Explore our Chennai directory by language, style and how each person handles enquiries."
+  },
+  "featuredSection": {
+    "title": "Chennai escort profiles",
+    "intro": "Open a portrait to see the full gallery, listed age and area. Save your favourites with the heart icon."
+  },
   "infoBlocks": {
-    "title": "How the directory works",
-    "intro": "Folio Directory is informational only. It does not handle bookings, payments or scheduling.",
+    "title": "Inside the Chennai directory",
+    "intro": "Start with a private WhatsApp enquiry. Ask for a recent photo and confirm who’s available in your area. Agree on the time, total cost and payment terms before you make plans.",
     "items": [
-      { "icon": "user-check", "title": "Profiles by consent", "text": "Each profile is created with, and approved by, the person it describes." },
-      { "icon": "image", "title": "Portfolio first", "text": "Profiles show photography, experience, skills and languages in a consistent format." },
-      { "icon": "shield", "title": "Privacy by default", "text": "No legal names, addresses or personal contact details are ever published." },
-      { "icon": "trash", "title": "Removal on request", "text": "Anyone can ask for a photograph or a whole profile to be taken down." }
+      {
+        "icon": "user-check",
+        "title": "Directory listings",
+        "text": "We display the age and area listed for each profile. We haven’t independently verified identity, age or current availability."
+      },
+      {
+        "icon": "image",
+        "title": "A quick introduction",
+        "text": "Each card shows a public display name, location tag and photo count."
+      },
+      {
+        "icon": "shield",
+        "title": "Privacy by default",
+        "text": "No legal names, addresses or personal contact details are ever published."
+      },
+      {
+        "icon": "trash",
+        "title": "Removal on request",
+        "text": "Anyone can ask for a photograph or a whole profile to be taken down."
+      }
     ]
   },
   "aboutSplit": {
     "eyebrow": "About the directory",
-    "title": "A clear, consistent place to present professional work",
+    "title": "How booking works",
     "body": [
-      "Folio Directory gives creative professionals a simple, well-organised page for their portfolio. Visitors can browse by category, search by skill or city, and view each person’s work in one place.",
-      "We keep the format deliberately consistent so profiles are easy to compare and easy to keep up to date."
+      "Start with a private WhatsApp enquiry. Ask for a recent photo and confirm who’s available in your area. Agree on the time, total cost and payment terms before you make plans."
     ],
-    "points": ["Organised by professional category", "Fast, image-led profile pages", "Simple content updates by the directory team"],
-    "image": { "src": "/images/site/about.svg", "alt": "Three people talking in a bright studio" },
-    "cta": { "label": "About the directory", "to": "/about" }
+    "points": [
+      "Photo checks",
+      "Private enquiries",
+      "Payment terms"
+    ],
+    "image": {
+      "src": "/images/photos/01.webp",
+      "alt": "Portrait in warm directional light",
+      "position": "50% 20%"
+    },
+    "cta": {
+      "label": "About the directory",
+      "to": "/about"
+    }
   },
   "standardsSplit": {
     "eyebrow": "Privacy & consent",
-    "title": "Published with permission, removed on request",
+    "title": "Your privacy and our photographs",
     "body": [
-      "Everyone listed is an adult who has given written consent to appear. They approve their photographs and text before publication and can change or withdraw them at any time."
+      "Report any concerns about a photo through the removal policy."
     ],
-    "points": ["Written consent for every profile", "Professional display names only", "Removal requests handled promptly"],
-    "image": { "src": "/images/site/standards.svg", "alt": "Two people reviewing photographs in a studio" },
-    "cta": { "label": "Content removal policy", "to": "/legal/content-removal" }
+    "points": [
+      "No personal contact details",
+      "No residential addresses",
+      "An image removal process"
+    ],
+    "image": {
+      "src": "/images/photos/22.webp",
+      "alt": "Studio portrait in black",
+      "position": "50% 0%"
+    },
+    "cta": {
+      "label": "Content removal policy",
+      "to": "/legal/content-removal"
+    }
   },
   "gallery": {
-    "title": "From the portfolios",
-    "intro": "Recent images from profiles in the directory.",
+    "title": "Chennai portrait gallery",
+    "intro": "Explore the full photo sets in our Chennai collection.",
     "images": [
-      { "src": "/images/gallery/01.svg", "alt": "Studio portrait against a pale backdrop", "width": 800, "height": 1000 },
-      { "src": "/images/gallery/02.svg", "alt": "Two people photographed in a studio", "width": 800, "height": 600 },
-      { "src": "/images/gallery/03.svg", "alt": "Square-format portrait in soft light", "width": 800, "height": 800 },
-      { "src": "/images/gallery/04.svg", "alt": "Half-length portrait against a grey-blue backdrop", "width": 800, "height": 1000 },
-      { "src": "/images/gallery/05.svg", "alt": "Two colleagues photographed side by side", "width": 800, "height": 600 },
-      { "src": "/images/gallery/06.svg", "alt": "Portrait against a warm beige backdrop", "width": 800, "height": 1000 },
-      { "src": "/images/gallery/07.svg", "alt": "Portrait in a sage-green studio", "width": 800, "height": 800 },
-      { "src": "/images/gallery/08.svg", "alt": "Two people in a lilac studio setting", "width": 800, "height": 600 }
+      {
+        "src": "/images/photos/13.webp",
+        "alt": "Bridal styling",
+        "position": "50% 12%"
+      },
+      {
+        "src": "/images/photos/14.webp",
+        "alt": "Evening fashion",
+        "position": "50% 32%"
+      },
+      {
+        "src": "/images/photos/16.webp",
+        "alt": "Stage make-up",
+        "position": "50% 12%"
+      },
+      {
+        "src": "/images/photos/18.webp",
+        "alt": "Movement study",
+        "position": "50% 25%"
+      },
+      {
+        "src": "/images/photos/19.webp",
+        "alt": "Portrait in red",
+        "position": "50% 9%"
+      },
+      {
+        "src": "/images/photos/11.webp",
+        "alt": "Beauty portrait",
+        "position": "50% 20%"
+      },
+      {
+        "src": "/images/photos/22.webp",
+        "alt": "Studio fashion",
+        "position": "50% 0%"
+      },
+      {
+        "src": "/images/photos/01.webp",
+        "alt": "Warm side lighting",
+        "position": "50% 20%"
+      }
     ]
   },
-  "faqSection": { "title": "Frequently asked questions", "intro": "Answers about profiles, privacy and how the directory works." },
-  "directoryPage": { "title": "All profiles", "intro": "Search and filter every profile in the directory.", "description": "Search profiles of creative professionals by name, skill, category or city." },
-  "categoriesPage": { "title": "Categories", "intro": "Choose a category to see its profiles.", "description": "Browse the directory by professional category." },
-  "aboutPage": { "title": "About Folio Directory", "description": "What Folio Directory is, how profiles are published, and our privacy and consent commitments." },
-  "contact": { "email": "hello@example.com", "note": "For profile updates, removal requests and general questions." },
+  "faqSection": {
+    "title": "Frequently asked questions",
+    "intro": "Answers about profiles, privacy and how the directory works."
+  },
+  "directoryPage": {
+    "title": "Profile gallery",
+    "intro": "Browse the collection by name or location. Open a portrait to see the full photo set.",
+    "description": "Browse Chennai escort listings and full photo galleries by location. Read about profile checks, private enquiries, rates and payment terms."
+  },
+  "categoriesPage": {
+    "title": "Escort categories",
+    "intro": "Explore our Chennai directory by language, style and how each person handles enquiries.",
+    "description": "A guide to the categories in the Chennai escort gallery."
+  },
+  "aboutPage": {
+    "title": "About Folio Atlas",
+    "description": "What Folio Atlas is, how profiles are published, and our privacy and consent commitments."
+  },
+  "contact": {
+    "email": "hello@example.com",
+    "note": "For profile updates, removal requests and general questions.",
+    "whatsapp": "919999999999"
+  },
   "footer": {
-    "statement": "An informational directory of creative professionals. No bookings, payments or scheduling are handled on this website.",
-    "copyright": "Folio Directory. Sample content: all profiles are fictional."
-  }
+    "statement": "Folio Atlas is a Chennai directory for adults. Availability varies by date and area.",
+    "copyright": "Folio Atlas · Chennai edition",
+    "headings": [
+      "Directory",
+      "Categories",
+      "Policies"
+    ]
+  },
+  "skip": "Skip to content"
 }

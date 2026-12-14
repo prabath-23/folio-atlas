@@ -1,7 +1,7 @@
 # Deployment
 
 `npm run build` produces a fully static `dist/` folder. Upload its contents to any static host.
-The site uses clean URLs (`/portfolio/elena-varga`), so the host must serve `index.html` for unknown
+The site uses clean URLs (`/profiles/jessie-williams`), so the host must serve `index.html` for unknown
 paths. Ready-made configuration is included for common hosts.
 
 | Host | What to do |
@@ -36,7 +36,7 @@ All routes and image paths adapt automatically. Update `RewriteBase` in `.htacce
 ### Before going live
 
 - [ ] Set `seo.siteUrl` in `src/data/site.json` to the real domain
-- [ ] Replace placeholder images and the `og` image (1200×630 JPG)
-- [ ] Replace `contact.email`
+- [ ] Verify image usage permission and choose a social preview image
+- [ ] Replace `contact.email` and verify `contact.whatsapp` with the business owner
 - [ ] Have the policy pages in `legal.json` reviewed
 - [ ] `npm run build` completes without errors

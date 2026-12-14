@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { site } from '@/content'
+import { site, asset } from '@/content'
+const [first, ...rest] = site.brand.name.split(' ')
 </script>
-
 <template>
-  <RouterLink to="/" class="flex items-center gap-2.5" :aria-label="`${site.brand.name} home`">
-    <span class="grid h-9 w-9 place-items-center rounded-lg bg-primary text-sm font-extrabold text-white" aria-hidden="true">F</span>
-    <span class="text-lg font-extrabold tracking-tight text-ink">{{ site.brand.name }}</span>
+  <RouterLink to="/" class="wordmark" :aria-label="site.brand.name">
+    <img :src="asset('/favicon.svg')" alt="" width="40" height="40" />
+    <span>{{ first }} <i>{{ rest.join(' ') }}</i></span>
   </RouterLink>
 </template>

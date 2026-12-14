@@ -3,30 +3,70 @@
     "title": "Privacy policy",
     "updated": "2026-12-01",
     "sections": [
-      { "heading": "Overview", "body": "This website is a static directory. It does not use accounts, forms, analytics or advertising cookies, and it does not collect personal data from visitors." },
-      { "heading": "People we represent", "body": "We publish only professional display names, biographies, professional experience, languages and approved photography. Legal names, locations and personal contact details are never published." },
-      { "heading": "Hosting logs", "body": "Our hosting provider may keep standard server logs (such as IP address and browser type) for security purposes. These are not used to identify visitors." },
-      { "heading": "Contact", "body": "Questions about privacy can be sent to the directory team by email at the address shown in the footer." }
+      {
+        "heading": "Overview",
+        "body": "The directory uses no analytics, advertising cookies or accounts. When you choose WhatsApp, your draft details are passed to WhatsApp in a link. Review the message before sending."
+      },
+      {
+        "heading": "Saved profiles",
+        "body": "The heart button stores profile identifiers in this tab’s session storage. Your selection stays in the browser and is never added to an enquiry. Use the heart again to remove a saved profile."
+      },
+      {
+        "heading": "Published profiles",
+        "body": "We show display names, photographs, listed ages and location tags. Contact us if you need to correct or remove a listing."
+      },
+      {
+        "heading": "Hosting logs",
+        "body": "Our hosting provider may keep standard server logs (such as IP address and browser type) for security purposes. These are not used to identify visitors."
+      },
+      {
+        "heading": "Contact",
+        "body": "Questions about privacy can be sent to the directory team by email at the address below."
+      }
     ]
   },
   "terms": {
     "title": "Terms of use",
     "updated": "2026-12-01",
     "sections": [
-      { "heading": "Use of this website", "body": "This website presents the professional portfolios of the people listed. It is provided for information only." },
-      { "heading": "Photography and copyright", "body": "All photographs remain the property of their respective photographers and subjects. They may not be copied, downloaded for reuse, altered or redistributed without written permission." },
-      { "heading": "No services offered", "body": "This website does not offer bookings, pricing or transactions. It is informational only." },
-      { "heading": "Changes", "body": "We may update these terms from time to time. The date above shows when they last changed." }
+      {
+        "heading": "Use of this website",
+        "body": "Folio Atlas is for adults aged 18 and over. We display the age and area listed for each profile. We haven’t independently verified identity, age or current availability."
+      },
+      {
+        "heading": "Photography and copyright",
+        "body": "All photographs remain the property of their respective photographers and subjects. They may not be copied, downloaded for reuse, altered or redistributed without written permission."
+      },
+      {
+        "heading": "Enquiries",
+        "body": "Opening WhatsApp prepares a draft. No payment or reservation is made on this website."
+      },
+      {
+        "heading": "Changes",
+        "body": "We may update these terms from time to time. The date above shows when they last changed."
+      }
     ]
   },
   "content-removal": {
     "title": "Content removal policy",
     "updated": "2026-12-01",
     "sections": [
-      { "heading": "Our commitment", "body": "Every person shown on this website has given written consent. Consent can be withdrawn at any time, for any reason." },
-      { "heading": "Listed professionals", "body": "Listed professionals may ask us to remove a single photograph, edit any text, or remove their entire portfolio. We act on these requests promptly and without question." },
-      { "heading": "Anyone else", "body": "If you believe you appear in a photograph without your consent, or that content infringes your rights, contact us with a link to the image. We will take the content down while we review the request." },
-      { "heading": "How to request removal", "body": "Email the directory team at the address in the footer with the subject line ‘Removal request’ and a link to the page or image concerned." }
+      {
+        "heading": "Our commitment",
+        "body": "If you have a concern about an image, please tell us which page it appears on so we can review it."
+      },
+      {
+        "heading": "Image corrections",
+        "body": "Contact the directory team to request a caption correction or image removal."
+      },
+      {
+        "heading": "Anyone else",
+        "body": "If you believe you appear in a photograph without your consent, or that content infringes your rights, contact us with a link to the image. We will take the content down while we review the request."
+      },
+      {
+        "heading": "How to request removal",
+        "body": "Email the directory team at the address below with the subject line ‘Removal request’ and a link to the page or image concerned."
+      }
     ]
   }
 }

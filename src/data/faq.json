@@ -1,8 +1,50 @@
 [
-  { "question": "What is Folio Directory?", "answer": "An informational directory where creative professionals — models, actors, presenters, photographers and stylists — present their portfolio, experience and languages." },
-  { "question": "Can I book someone through this website?", "answer": "No. The directory does not take bookings, handle payments or manage schedules. It only presents professional profiles." },
-  { "question": "Who can appear in the directory?", "answer": "Adults working professionally in one of the listed categories who have given written consent for their profile to be published." },
-  { "question": "What personal information is shown?", "answer": "Only a professional display name, city, category, biography, skills, languages, experience and approved photographs. Legal names and personal contact details are never published." },
-  { "question": "How do I update or remove a profile?", "answer": "Email the directory team from the address in the footer. Updates and removals are handled promptly; see the content removal policy for details." },
-  { "question": "I appear in a photo and did not consent. What should I do?", "answer": "Contact us with a link to the page. We will take the image down while we review the request." }
+  {
+    "question": "How does Folio Atlas work?",
+    "answer": "We bring Chennai escort listings and photo galleries together in one directory. Browse by area, save a shortlist in this tab and use WhatsApp for a private enquiry."
+  },
+  {
+    "question": "How can I check whether a photo is recent?",
+    "answer": "Open the full gallery and ask when the photos were taken. Several portraits can come from a single shoot. We haven’t independently verified the identity or age of each person pictured."
+  },
+  {
+    "question": "Which parts of Chennai are covered?",
+    "answer": "Our directory covers central Chennai, including Egmore, T. Nagar and Nungambakkam, as well as Guindy, Adyar, OMR and ECR. Open Locations to see the full list."
+  },
+  {
+    "question": "Does an enquiry confirm a booking?",
+    "answer": "No. We open an editable WhatsApp draft for you to review. You choose whether to send it. The profile, time, location and total still need confirmation."
+  },
+  {
+    "question": "What do incall and outcall mean?",
+    "answer": "Incall refers to a host’s venue. Outcall refers to a location chosen by the visitor. Guest rules vary by property."
+  },
+  {
+    "question": "Who can see my shortlist?",
+    "answer": "The heart saves a profile in this browser tab. Your selection stays out of the WhatsApp draft. Anyone with access to the tab can see it."
+  },
+  {
+    "question": "What rates should I expect in Chennai?",
+    "answer": "Our guide gives an estimated range of ₹10,000–₹15,000 for one session and ₹35,000–₹50,000 for a full night. Check Booking & rates for all four examples and confirm the final quote separately."
+  },
+  {
+    "question": "Are same-day and late-night enquiries possible?",
+    "answer": "You can send an enquiry at any hour, including weekends. Reply times vary. For a same-day request, wait for confirmation before setting out."
+  },
+  {
+    "question": "Is an advance required?",
+    "answer": "We take no deposits or payments through Folio Atlas. Ask whether you can pay in cash after meeting. If you agreed to pay on arrival, pause if anyone later requests an advance."
+  },
+  {
+    "question": "Can I ask about language or other preferences?",
+    "answer": "Yes. A category label alone cannot confirm the languages someone speaks or their preferences. Ask directly and respect each person’s boundaries."
+  },
+  {
+    "question": "How are overnight or travel requests handled?",
+    "answer": "Our rate guide lists full nights separately. Confirm the start and end times, travel costs and any venue expenses before you agree."
+  },
+  {
+    "question": "What about social events?",
+    "answer": "For adult social companionship enquiries, include the area, date and expected duration in the WhatsApp draft. Check venue requirements separately."
+  }
 ]

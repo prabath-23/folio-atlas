@@ -3,9 +3,9 @@
 import { chromium } from 'playwright'
 import { mkdirSync } from 'node:fs'
 
-const base = process.argv[2] ?? 'http://localhost:4179'
+const base = process.argv[2] ?? 'http://localhost:4173'
 const widths = [390, 768, 1024, 1440]
-const pages = { home: '/', profiles: '/profiles', category: '/categories/actors', profile: '/profiles/maya-chen', about: '/about', legal: '/legal/privacy' }
+const pages = { home: '/', profiles: '/profiles', category: '/categories', areas: '/areas', faq: '/faq', booking: '/booking', profile: '/profiles/jessie-williams', guide: '/guide', legal: '/legal/privacy' }
 mkdirSync('screenshots', { recursive: true })
 const browser = await chromium.launch()
 const issues = []
